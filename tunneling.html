@@ -1,0 +1,1383 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Protected Tunneling in 1v1 LOL</title>
+  <meta name="description" content="Build short protected tunnels in 1v1 LOL. Practice straight paths, diagonal turns and drops, then pick an exit that faces the next safe tile.">
+  <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+  <meta name="theme-color" content="#0c0d21">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://1-v-1-lol-unblocked.github.io/tunneling.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/exo.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Protected Tunneling in 1v1 LOL">
+  <meta property="og:description" content="Build short protected tunnels in 1v1 LOL. Practice straight paths, diagonal turns and drops, then pick an exit that faces the next safe tile.">
+  <meta property="og:url" content="https://1-v-1-lol-unblocked.github.io/tunneling.html">
+  <meta property="og:site_name" content="1v1 LOL Unblocked">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="og:image" content="https://1-v-1-lol-unblocked.github.io/assets/guide/1v1-lol-corridor-with-ramp.webp">
+  <meta name="twitter:image" content="https://1-v-1-lol-unblocked.github.io/assets/guide/1v1-lol-corridor-with-ramp.webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://1-v-1-lol-unblocked.github.io/#site",
+      "url": "https://1-v-1-lol-unblocked.github.io/",
+      "name": "1v1 LOL Unblocked",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://1-v-1-lol-unblocked.github.io/tunneling.html#page",
+      "url": "https://1-v-1-lol-unblocked.github.io/tunneling.html",
+      "name": "Protected Tunneling in 1v1 LOL",
+      "description": "Build short protected tunnels in 1v1 LOL. Practice straight paths, diagonal turns and drops, then pick an exit that faces the next safe tile.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://1-v-1-lol-unblocked.github.io/#site"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://1-v-1-lol-unblocked.github.io/assets/guide/1v1-lol-corridor-with-ramp.webp"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://1-v-1-lol-unblocked.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Protected Tunneling",
+          "item": "https://1-v-1-lol-unblocked.github.io/tunneling.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Protected Tunneling in 1v1 LOL",
+      "inLanguage": "en",
+      "mainEntityOfPage": {
+        "@id": "https://1-v-1-lol-unblocked.github.io/tunneling.html#page"
+      },
+      "description": "Build short protected tunnels in 1v1 LOL. Practice straight paths, diagonal turns and drops, then pick an exit that faces the next safe tile.",
+      "author": {
+        "@type": "Organization",
+        "name": "1v1 LOL Unblocked"
+      },
+      "image": "https://1-v-1-lol-unblocked.github.io/assets/guide/1v1-lol-corridor-with-ramp.webp"
+    }
+  ]
+}
+  </script>
+  <style>
+
+    @font-face{font-family:Exo;src:url(/assets/fonts/exo.woff2) format("woff2");font-style:italic;font-weight:900;font-display:swap}
+    @font-face{font-family:Inter;src:url(/assets/fonts/inter.woff2) format("woff2");font-weight:400;font-display:swap}
+    @font-face{font-family:Inter;src:url(/assets/fonts/inter-semi.woff2) format("woff2");font-weight:600;font-display:swap}
+    @font-face{font-family:Inter;src:url(/assets/fonts/inter-bold.woff2) format("woff2");font-weight:700 900;font-display:swap}
+    :root{
+      --ink:#fafaff;
+      --soft:#c3c6de;
+      --muted:#9da2c2;
+      --panel:#191a34;
+      --edge:#323451;
+      --gold:#ffdc39;
+      --aqua:#60eafa;
+      --purple:#9d8aff;
+      --hot:#ff7c9d;
+      --r:20px;
+      --display:italic 900 1rem/1.05 Exo,Impact,sans-serif;
+      --gutter:clamp(40px,4.4vw,80px);
+      color-scheme:dark;
+      font:100%/1.6 Inter,system-ui,sans-serif;
+      color:var(--ink);
+      background:#0c0d20;
+      scroll-behavior:smooth;
+      scroll-padding-top:22px
+    }
+    *{box-sizing:border-box}
+    body,h1,h2,h3,p,figure,ul,ol,dl,dd{margin:0}
+    body{min-width:300px;isolation:isolate}
+    body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+    body::before{
+      background:radial-gradient(ellipse 70% 59% at 12% 0%,#33246b80,transparent 82%),
+        radial-gradient(ellipse 45% 80% at 106% 36%,#2722696b,transparent 90%),
+        linear-gradient(115deg,transparent 63%,#7155fa06 63% 67%,transparent 67% 68.8%,#7155fa08 68.8% 76%,transparent 76%)
+    }
+    body::after{background-image:radial-gradient(#bbb0ff20 1px,transparent 1.3px);background-size:10px 10px;mask-image:linear-gradient(113deg,black,transparent 17% 80%,black);opacity:.75}
+    img,svg{display:block}
+    img{max-width:100%;height:auto}
+    svg{width:1.32em;height:1.32em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+    button,input,select{font:inherit;color:inherit}
+    button,a,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+    button{padding:0;border:0;background:none;cursor:pointer}
+    button:disabled{cursor:default}
+    a{color:inherit;text-decoration:none}
+    p{color:var(--soft)}
+    p a,dd a,.inline-link{color:#a79bff;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+    p a:hover,.inline-link:hover{color:var(--aqua)}
+    :focus-visible{outline:3px solid var(--aqua);outline-offset:4px}
+    ::selection{background:#6342d9;color:white}
+    [hidden]{display:none!important}
+    .visually-hidden,.skip:not(:focus){position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .skip:focus{position:fixed;top:10px;left:10px;z-index:10;background:var(--gold);color:#101124;padding:.65rem}
+    .site{max-width:1480px;width:calc(100% - 2 * var(--gutter));margin:0 auto;display:grid;grid-template-columns:clamp(246px,19.9vw,298px) minmax(0,1fr);align-items:start;gap:clamp(24px,2.3vw,40px);padding:26px 0 32px}
+    .rail{position:sticky;top:20px;max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#504976 transparent;border-radius:var(--r)}
+    .rail-upper{background:linear-gradient(160deg,#222342,#18192f 36%,#191933);border:1px solid #393955;border-radius:var(--r);padding:0 15px 15px}
+    .brand{display:flex;flex-direction:column;align-items:center;justify-content:center;width:max-content;margin:auto;padding:23px 6px 25px;transform:rotate(-4deg);user-select:none}
+    .type-mark{font:var(--display);font-size:clamp(2.7rem,3.4vw,3.32rem);line-height:1;letter-spacing:-.06em;transform:skew(-5deg);-webkit-text-stroke:5px #0a0a1a;paint-order:stroke fill;color:white;text-shadow:0 5px #09091a}
+    .type-mark b{font-size:.88em;color:#ff5540;font-weight:900}
+    .brand-stripe{display:flex;align-items:center;margin-top:4px;color:var(--gold);font:var(--display);letter-spacing:.14em;font-size:.9rem}
+    .brand-stripe::before,.brand-stripe::after{content:"";width:17px;height:9px;margin:0 7px;transform:skew(-25deg);background:repeating-linear-gradient(90deg,#ffcf39 0 4px,transparent 4px 6px)}
+    .nav a{display:flex;align-items:center;gap:14px;min-height:clamp(50px,5.85vh,61px);font-size:1.025rem;line-height:1.2;font-weight:600;position:relative;border-radius:12px;padding:9px 15px;color:#e3e5fc;isolation:isolate}
+    .nav a+a{margin-top:4px}
+    .nav img{width:32px;height:32px;object-fit:contain;filter:drop-shadow(0 2px 3px #08091780);transition:transform .18s}
+    .nav a[aria-current] img{filter:brightness(1.34) saturate(1.28) drop-shadow(0 2px 3px #0a073779)}
+    .nav a:hover{background:#ffffff09;color:white}
+    .nav a:hover img{transform:scale(1.12) rotate(-7deg)}
+    .nav a[aria-current]{background:linear-gradient(105deg,#7046ef,#8759ff 80%,#7750fc);box-shadow:inset 0 1px #c0adff70,0 4px 16px #4628bf40;color:white;font-weight:700;overflow:hidden}
+    .nav a[aria-current]::after{content:"";position:absolute;right:-7px;top:0;height:100%;width:49px;transform:skew(-26deg);background:repeating-linear-gradient(90deg,#fff1 0 10px,transparent 10px 16px);z-index:-1}
+    .nav-rule{height:1px;background:#ffffff16;margin:12px 10px}
+    .tip{background:radial-gradient(ellipse at top left,#7044d2ab,transparent 66%),linear-gradient(120deg,#2f2167,#241d4b);border:1px solid #574598;border-radius:var(--r);margin-top:18px;padding:16px 18px 18px;position:relative;isolation:isolate;overflow:hidden}
+    .tip::before{content:"";position:absolute;inset:0;z-index:-1;opacity:.2;background:radial-gradient(#a594ef 1px,transparent 1.5px) right top/8px 8px;mask-image:linear-gradient(212deg,black,transparent 44%)}
+    .tip h2{font-size:1.22rem;gap:9px;color:#ffe14b}
+    .tip h2 img{width:39px}
+    .tip p{margin-top:10px;color:#f1efff;font-size:.925rem;line-height:1.55}
+    .tip button{margin-left:auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:#ffffff10;color:#eadfff}
+    .tip button:hover,.tool:hover,.mini:hover{background-color:#ffffff1a;color:white}
+    .tip button svg{width:18px;height:18px}
+    .mobile-head,.scrim,.rail-close{display:none}
+    main{min-width:0}
+    .intro{display:grid;grid-template-columns:minmax(0,1fr) max-content;align-items:center;column-gap:22px;row-gap:9px;margin:5px 0 21px}
+    h1,h2,h3{font:var(--display);text-transform:uppercase;letter-spacing:-.02em}
+    h1{text-transform:none;white-space:nowrap;font-size:clamp(2.3rem,3.7vw,3.78rem);letter-spacing:-.04em;text-shadow:0 4px #07081a}
+    h1 span{text-transform:uppercase;color:var(--gold)}
+    .intro p{max-width:100%;font-size:clamp(1rem,1.15vw,1.12rem);grid-column:1/-1;line-height:1.5}
+    .intro .search-launch{grid-area:1/2}
+    .search-launch{display:flex;align-items:center;justify-self:end;gap:11px;padding:0 12px 0 15px;height:44px;min-width:212px;color:#b8bbd9;background:#1b1c36;border:1px solid #373953;border-radius:13px;font-size:.9rem;font-weight:600}
+    .search-launch:hover{border-color:#8070d2;color:white}
+    .search-launch kbd{font:inherit;margin-left:auto;font-size:.825rem;border:1px solid #494b67;line-height:1.5;background:#272943;border-radius:5px;padding:0 7px}
+    .player{border:1px solid #414264;border-radius:var(--r);background:#1b1c37;box-shadow:0 16px 42px #04041154,0 0 40px #683df316;overflow:hidden;position:relative}
+    .screen{position:relative;aspect-ratio:16/9;width:100%;display:grid;place-items:center;isolation:isolate;background:#0b102b;overflow:hidden;container-type:inline-size}
+    .screen iframe,.poster,.arena-art,.burst{position:absolute;inset:0;border:0;width:100%;height:100%}
+    .frame-loading{
+      margin:0 12px;
+      padding:10px 14px;
+      background:#1c203e;
+      border:1px solid #494e75;
+      border-radius:12px;
+      color:white;
+      z-index:2;
+      pointer-events:none;
+    }
+    .poster{display:flex;align-items:center;justify-content:center;flex-direction:column;isolation:isolate;overflow:hidden;gap:3.9cqw;padding-bottom:.85cqw;user-select:none}
+    .arena-art{z-index:-3;object-fit:contain;filter:saturate(1.5) contrast(1.06)}
+    .poster::before,.poster::after{content:"";position:absolute;inset:0;z-index:-2;pointer-events:none}
+    .poster::before{background:radial-gradient(ellipse 62% 83% at 2% 54%,#0065ff70,transparent 69%),radial-gradient(ellipse 59% 82% at 100% 57%,#ff471954,transparent 65%),linear-gradient(0deg,#18082c8a,transparent 28%,transparent 84%,#000d4a1f)}
+    .poster::after{background:radial-gradient(ellipse 59% 68% at 50% 43%,transparent 50%,#08022833 100%);box-shadow:inset 0 0 0 1px #ffffff14}
+    .burst{z-index:-1;opacity:.44;background:repeating-conic-gradient(from -37deg at 50% 49%,#e6ebff73 0deg .18deg,transparent .24deg 6deg,#fff6 .0deg 6.65deg,transparent 6.8deg 19deg,#e1f3ff54 19.1deg 19.25deg,transparent 19.35deg 33deg);mask-image:radial-gradient(ellipse,transparent 49%,#0008 73%,black 100%)}
+    .wordmark{width:30.5%;height:auto;transform:translateX(3%) rotate(-5deg);filter:drop-shadow(0 .6cqw 0 #07091e8a) drop-shadow(0 0 3cqw #8dc5ff5c)}
+    .play{position:relative;display:flex;align-items:center;justify-content:center;isolation:isolate;gap:1.3cqw;min-height:8cqw;padding:0 3cqw;border:.38cqw solid #191325;border-radius:1.65cqw;transform:skew(-8deg);background:linear-gradient(#ffec56,#ffcf16 85%);box-shadow:inset 0 .44cqw #fff69a,inset 0 -.32cqw #ffb723,0 .68cqw #e97910,0 1.08cqw #1a1228,0 1.75cqw 2.7cqw #0e092d78;color:#171327;font:var(--display);font-size:3.35cqw;letter-spacing:-.035em;transition:transform .18s;overflow:hidden}
+    .play svg{width:3.2cqw;height:3.2cqw;transform:skew(8deg);fill:currentColor;stroke-width:1}
+    .play::after{content:"";position:absolute;inset:-10% -50%;z-index:-1;background:linear-gradient(110deg,transparent 43%,#fff9 47%,transparent 53%);transform:translateX(-50%);animation:glint 5s ease-in-out infinite;pointer-events:none}
+    @keyframes glint{0%,66%{transform:translateX(-45%)}82%,100%{transform:translateX(50%)}}
+    .play:hover{transform:skew(-8deg) scale(1.055);filter:brightness(1.06)}
+    .play:active{transform:skew(-8deg) translateY(.4cqw)}
+    .game-bar{display:flex;align-items:center;padding:11px 15px;gap:6px;border-top:1px solid #434765}
+    .tool,.mini,.primary,.action,.switches button{display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:9px 13px;border-radius:10px;font-weight:600;font-size:.94rem;line-height:1.35;min-height:41px;transition:background-color .16s,color .16s}
+    .tool{color:#e7e9ff}
+    .tool svg{width:21px;height:21px;stroke-width:1.9}
+    .tool:first-child svg{width:24px;height:24px}
+    .mini{color:#d1d3ec;width:42px;padding:0}
+    .mini svg{width:21px;height:21px}
+    .flex-space{flex:1}
+    .bar-line{width:1px;height:20px;background:#ffffff26;margin:0 5px}
+    .primary{background:linear-gradient(105deg,#7351ef,#8059ff);color:#fff;box-shadow:inset 0 1px #c5b5ff75,0 3px 10px #4723e32e;border:1px solid #947aff60;padding:9px 17px;font-weight:700}
+    .primary:hover{filter:brightness(1.16)}
+    .primary svg{stroke-width:2.3}
+    .player:fullscreen,.player.expanded{width:100%;height:100%;border:0;border-radius:0;background:#060719;display:flex;flex-direction:column}
+    .player.expanded{position:fixed;inset:0;z-index:15;height:100dvh}
+    .player:fullscreen .screen,.player.expanded .screen{aspect-ratio:auto;flex:1;min-height:0}
+    .player:fullscreen .poster,.player.expanded .poster{width:min(100%,(100dvh - 64px) * 16 / 9);aspect-ratio:16/9;height:auto;inset:0;margin:auto;container-type:inline-size}
+    .player:fullscreen .game-bar,.player.expanded .game-bar{background:#191932;flex:none;padding-block:7px}
+    .status-msg{padding:.65rem 1rem;font-size:.9rem;background:#292951;color:white;text-align:center}
+    .launch-notes{
+      margin-top:12px;
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:9px;
+    }
+    .launch-notes a{
+      min-width:0;
+      display:grid;
+      grid-template-columns:32px 1fr;
+      align-items:center;
+      gap:4px 10px;
+      padding:11px 13px;
+      background:#1a1934;
+      border:1px solid #3a385b;
+      border-radius:13px;
+      line-height:1.38;
+    }
+    .launch-notes img{width:30px;height:30px;grid-row:span 2}
+    .launch-notes strong{color:white;font-size:.93rem;align-self:end}
+    .launch-notes span{color:var(--soft);font-size:.845rem;align-self:start}
+    .launch-notes a:hover{border-color:var(--purple);background:#262146}
+
+    .block{margin-top:38px}
+    .row,h2,.row-title{display:flex;align-items:center;gap:12px}
+    h2{font-size:clamp(1.65rem,2.08vw,2.14rem)}
+    h2 img,.row-title img{width:38px;height:38px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px #06051d77)}
+    h3{font-size:1.42rem}
+    .module-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}
+    .module-head::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,#48456d80,#4d497513);margin-inline:6px;order:1}
+    .module-head button{order:2}
+    .action{color:#ccc5ff;background:#292644;border:1px solid #443f69;font-size:.885rem;min-height:37px;padding:7px 13px}
+    .action:hover{background:#3d3667;border-color:#8679e3}
+    .action svg{width:17px;height:17px}
+    #modes{margin-top:29px}
+    .mode-set,.other-games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .mode-set+.mode-set{margin-top:18px}
+    .mode,.game-card{display:flex;flex-direction:column;overflow:hidden;border-radius:17px;text-align:left;position:relative;background:var(--panel);border:1px solid #383954;transition:transform .2s,border .2s,box-shadow .2s}
+    .mode{--pop:#54e7ff;--halo:#1670d639;border-color:color-mix(in srgb,var(--pop) 55%,#272744);background:linear-gradient(140deg,var(--halo),transparent 100%),#1c1c39}
+    .mode.pink{--pop:#ff73b9;--halo:#bc218943}
+    .mode.yellow{--pop:#ffdb4d;--halo:#e87d1438}
+    .mode.violet{--pop:#ba8afe;--halo:#9943fb41}
+    .mode.green{--pop:#67efa6;--halo:#1c8b6557}
+    .mode.coral{--pop:#ff926d;--halo:#b33c2a71}
+    .mode:hover,.game-card:hover{transform:translateY(-4px);border-color:var(--pop,#b7abff);box-shadow:0 8px 27px var(--halo,#39277f77)}
+    .mode img,.game-card img{width:100%;aspect-ratio:16/9;display:block;object-fit:cover;height:auto}
+    .caption{padding:14px 16px 17px;display:block;width:100%}
+    .caption strong{font:var(--display);text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;gap:.4rem;font-size:clamp(1.25rem,1.58vw,1.625rem);color:var(--pop,white)}
+    .caption svg{background:#ffffff11;border-radius:7px;width:26px;height:26px;padding:5px;stroke-width:2.6}
+    .caption small{display:block;color:#d3d4eb;margin-top:6px;font-size:.94rem;line-height:1.5}
+    .panel{background:var(--panel);border:1px solid var(--edge);border-radius:var(--r);padding:clamp(20px,2vw,32px)}
+    .match{background:linear-gradient(122deg,#25214a 0%,#181a36 71%);display:grid;grid-template-columns:1.02fr 1.35fr;align-items:center;gap:clamp(22px,3.4vw,56px)}
+    .match h2,.column-copy h2,.practice h2,.fix h2{margin-bottom:16px}
+    .match p+p,.column-copy p+p,.practice p+p{margin-top:13px}
+    .sequence{padding:0;list-style:none;display:grid;gap:18px}
+    .sequence li{display:grid;gap:2px 16px;grid-template-columns:46px 1fr}
+    .sequence strong{font-size:1.075rem}
+    .sequence img{width:44px;height:44px;grid-row:span 2;margin-top:4px}
+    .sequence p,.piece-notes dd,.weapons dd{color:var(--soft);font-size:.97rem;line-height:1.6}
+    .pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .reference{display:grid;grid-template-columns:1.12fr 1fr;gap:20px}
+    .keys-panel,.practice{min-width:0;display:flex;flex-direction:column}
+    .keys-panel{padding:22px 24px}
+    .switches{display:flex;align-items:stretch;background:#101128;border-radius:12px;padding:4px;gap:4px}
+    .switches button{flex:1;color:#babbdf;font-size:.925rem;padding:7px 9px;min-height:37px;border-radius:9px}
+    .switches button[aria-pressed=true]{background:#6344cf;color:white;box-shadow:inset 0 1px #9474ff99}
+    .switches button:hover:not([aria-pressed=true]){background:#242545}
+    table{border-collapse:collapse;width:100%;margin:10px 0}
+    td,th{padding:12px 0;color:#edefed;vertical-align:middle}
+    th{text-align:left;font-weight:600;color:#ced1e7;padding-right:10px}
+    td{text-align:right;line-height:1.9}
+    tr+tr{border-top:1px solid #333451}
+    kbd{display:inline-block;font:600 .875rem/1.4 Inter,sans-serif;background:linear-gradient(#343659,#282948);border:1px solid #525477;border-bottom-width:3px;min-width:29px;text-align:center;border-radius:7px;padding:3px 7px;color:white;white-space:nowrap}
+    .fine{font-size:.91rem;line-height:1.55;color:#b0b6d7}
+    .keys-panel .fine{padding-top:10px;margin-top:auto}
+    .practice{background:radial-gradient(ellipse at top right,#19748c46,transparent 70%),#181c37}
+    .practice h3{display:flex;align-items:center;gap:10px;color:var(--aqua);margin-bottom:12px}
+    .practice h3 img{width:33px}
+    .timeline{display:flex;gap:5px;margin:20px 0 14px}
+    .timeline i{height:14px;border-radius:4px;background:var(--bar);flex:var(--weight)}
+    .timeline i:first-child{border-radius:10px 4px 4px 10px}
+    .timeline i:last-child{border-radius:4px 10px 10px 4px}
+    .phase{display:flex;align-items:center;gap:11px;color:#eef0ff;font-weight:600;line-height:1.45;padding:6px 0}
+    .phase::before{content:"";background:var(--bar);width:12px;height:12px;flex:none;border-radius:4px}
+    .phase time{margin-left:auto;font-variant-numeric:tabular-nums;color:#ccd0ea}
+    .phase.active{color:var(--bar)}
+    .opening{--bar:#56dff9;--weight:1}
+    .window{--bar:#b394ff;--weight:2}
+    .return{--bar:#ffca53;--weight:2}
+    .clock{margin-top:auto;padding-top:16px;flex-wrap:wrap;gap:8px}
+    .clock output{font:var(--display);font-size:2.15rem;font-variant-numeric:tabular-nums;letter-spacing:-.03em;margin-right:auto}
+    .clock .primary{padding-inline:14px}
+    .clock .mini{background:#ffffff0e}
+    .cue{margin-top:14px;color:white;border-left:3px solid var(--aqua);padding-left:12px}
+    .chapter{padding:0;overflow:hidden}
+    .column-copy{padding:clamp(19px,1.9vw,29px)}
+    .column-copy h2{font-size:clamp(1.48rem,1.9vw,1.95rem)}
+    .column-copy dl{margin-top:21px}
+    .field-shot{
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(0,.86fr);
+      gap:13px;
+      align-items:center;
+      background:#101129;
+      padding:9px 12px 9px 9px;
+      border-radius:13px;
+      border:1px solid #ffffff17;
+      margin:17px 0;
+    }
+    .field-shot img{width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:8px}
+    .field-shot figcaption{font-size:.91rem;line-height:1.48;color:var(--soft)}
+    dt{font-weight:700;margin-bottom:3px}
+    dd+dt{margin-top:14px}
+    .piece-notes dt{color:var(--aqua)}
+    .weapons dt{color:#ffbd76}
+    .fix{background:linear-gradient(125deg,#2e2055 0%,#1b1938 70%);border-color:#473767}
+    .mistakes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .mistakes article{background:#0e0f284d;border-radius:15px;border:1px solid #ffffff15;padding:17px 18px}
+    .mistakes h3{font:700 1.03rem/1.35 Inter,system-ui,sans-serif;text-transform:none;color:var(--gold);letter-spacing:0;margin-bottom:8px}
+    .mistakes article:nth-child(2) h3{color:var(--aqua)}
+    .mistakes article:last-child h3{color:#fea8c7}
+    .trouble{background:linear-gradient(150deg,#192d48,#1a1a37 68%);border-color:#3b5377}
+    .trouble h2{margin-bottom:14px}
+    .trouble dl{margin-top:14px}
+    .trouble dt{
+      display:flex;
+      align-items:center;
+      gap:9px;
+      font-size:1.035rem;
+      color:var(--aqua);
+    }
+    .trouble dd{color:var(--soft);padding-bottom:10px}
+    .trouble dd:last-child{padding-bottom:0}
+    .trouble dd+dt{padding-top:12px;margin-top:0;border-top:1px solid #ffffff1a}
+    .mistakes p,.caption small,.sequence p,.piece-notes dd,.weapons dd{font-size:1rem}
+    .questions{display:grid;gap:10px}
+    details{background:var(--panel);border-radius:15px;border:1px solid var(--edge)}
+    summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:20px;font-weight:600;font-size:1.06rem;padding:17px 21px}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"+";color:#b6a3ff;font-size:1.62rem;font-weight:400;line-height:1}
+    details[open] summary::after{content:"−"}
+    details[open],details:hover{border-color:#655898}
+    details p{padding:0 22px 20px;max-width:86ch}
+    .game-card .caption{padding-block:16px}
+    .game-card .caption strong{font-size:1.25rem}
+    footer{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;border-top:1px solid #ffffff17;margin-top:32px;padding:22px 0 4px;color:var(--muted);font-size:.91rem}
+    footer b{color:#e4e3fa;margin-right:auto}
+    footer a:hover{color:white}
+
+    #bar-clock{color:var(--aqua);font-weight:700;font-variant-numeric:tabular-nums;background:#0e1734;border-radius:9px;padding:7px 10px;font-size:.9rem}
+    @media(max-width:680px){
+      .game-bar:has(#bar-clock:not([hidden])) .tool span,.game-bar:has(#bar-clock:not([hidden])) #fullscreen span,.game-bar:has(#bar-clock:not([hidden])) .bar-line{display:none}
+      .game-bar:has(#bar-clock:not([hidden])) button:not(#bar-clock){width:34px;padding-inline:4px}
+      #bar-clock{font-size:.8rem;padding-inline:5px;max-width:80px}
+    }
+    .rail-close.mini{display:none}
+    dialog{max-width:min(520px,calc(100% - 28px));width:100%;max-height:86dvh;color:white;position:fixed;background:#1c1e3b;border-radius:21px;border:1px solid #514f79;box-shadow:0 22px 80px #010214a6;padding:24px;overflow:auto;overscroll-behavior:contain}
+    dialog::backdrop{background:#07071ecc;backdrop-filter:blur(6px)}
+    dialog h2{font-size:1.55rem}
+    dialog .row{margin-bottom:15px}
+    dialog .row .mini{margin-left:auto;background:#ffffff0d;flex:none}
+    dialog p+p{margin-top:12px}
+    dialog .primary,dialog .action{margin-top:20px;width:100%}
+    .choice{display:flex;gap:12px;align-items:baseline;background:#11132e;border-radius:14px;padding:15px;cursor:pointer;margin:10px 0}
+    .choice small{display:block;font-size:.925rem;color:var(--soft);line-height:1.55;margin-top:4px}
+    input[type="radio"]{accent-color:#9b83ff;width:16px;height:16px;flex:none;margin:0}
+    input:not([type=radio]){display:block;width:100%;padding:12px;border-radius:11px;background:#101129;border:1px solid #474968}
+    .results{margin-top:14px;display:grid;gap:5px;max-height:46dvh;overflow:auto}
+    .results a{display:flex;align-items:center;gap:13px;border-radius:10px;color:#ebedff;font-weight:600;padding:10px}
+    .results a:hover,.results a:focus{background:#383367}
+    .results img{width:29px;height:29px;flex:none}
+    .results a strong,.results a small{display:block}
+    .results a small{font-size:.875rem;color:#c5c8e2;font-weight:400;line-height:1.45}
+    #search-status{font-size:.875rem;color:#ced0e5;margin-top:10px}
+    #guide-search .results{margin-top:5px}
+    #guide-search .results a:focus-visible{outline-offset:-2px}
+    .results p{padding:12px 4px}
+    .no-scroll,.menu-open,body:has(dialog[open]){overflow:hidden}
+    @media(min-width:1001px) and (max-height:845px){
+      .brand{padding-block:17px 19px}
+      .nav a{min-height:46px;padding:7px 12px}
+      .nav img{width:30px;height:30px}
+      .nav-rule{margin-block:9px}
+      .tip{padding-block:13px}
+      .tip h2 img{width:32px;height:32px}
+    }
+    @media(min-width:1001px) and (max-height:780px){
+      .nav a+a{margin-top:2px}
+      .tip{margin-top:14px;padding-block:10px}
+      .tip p{margin-top:5px;font-size:.91rem;line-height:1.45}
+      .nav-rule{margin-block:8px}
+      .rail{top:12px;max-height:calc(100dvh - 28px)}
+    }
+    @media(max-width:1200px){
+      .site{gap:22px;grid-template-columns:236px minmax(0,1fr)}
+      .search-launch{min-width:44px;padding:0 12px}
+      .search-launch kbd{display:none}
+      .mode-set,.other-games,.mistakes{gap:12px}
+      .mode-set+.mode-set{margin-top:12px}
+      .reference,.pair{gap:15px}
+      .caption{padding:13px}
+      .caption small{font-size:.94rem}
+      .reference{grid-template-columns:1fr 1fr}
+      .keys-panel{padding:18px}
+      .switches button{font-size:.875rem;padding-inline:7px}
+      .clock output{font-size:1.9rem}
+      .mistakes article{padding:14px}
+    }
+    @media(max-width:1000px){
+      :root{--gutter:clamp(18px,4.7vw,40px);scroll-padding-top:83px}
+      .site{display:block;padding-top:18px}
+      .mobile-head{display:flex;align-items:center;justify-content:space-between;gap:10px;position:sticky;top:0;z-index:5;background:#13142cf5;backdrop-filter:blur(18px);border-bottom:1px solid #ffffff16;padding:10px var(--gutter)}
+      .mobile-head .type-mark{font-size:2.06rem}
+      .mobile-head button{background:#292a49;color:#fff}
+      .rail{display:none;position:fixed;inset:0 auto 0 0;width:min(325px,88%);max-height:100dvh;border-radius:0;z-index:9;padding:12px;background:#101026}
+      .rail.visible{display:block}
+      .scrim{display:block;position:fixed;inset:0;background:#06051ccc;z-index:8}
+      .rail-close.mini{display:inline-flex;position:absolute;top:20px;right:20px;z-index:1}
+      .intro{display:block;margin-top:0;margin-bottom:16px}
+      h1{font-size:clamp(2.1rem,5vw,3rem);margin-bottom:8px}
+      .search-launch{display:none}
+      .mode-set,.other-games{gap:14px}
+      .match{gap:22px}
+      .tip{margin-top:12px}
+    }
+    @media(max-width:760px){
+      .reference,.match,.pair{grid-template-columns:1fr}
+      .mistakes{grid-template-columns:1fr}
+      .game-bar{padding:9px;gap:4px}
+      .tool{padding-inline:9px}
+      .match{align-items:start}
+      .mode-set,.other-games{gap:10px}
+      .module-head::after{display:none}
+      .mode img,.game-card img{object-fit:cover}
+      .caption{padding:11px}
+      .caption strong,.game-card .caption strong{font-size:1.11rem}
+      .caption small{font-size:.91rem}
+      .caption svg{display:none}
+      .clock{gap:10px}
+      .game-bar .primary{padding-inline:11px}
+      .practice,.keys-panel,.column-copy{padding:21px}
+      .block{margin-top:27px}
+      .chapter{display:grid;grid-template-columns:1fr}
+      footer b{width:100%}
+    }
+    @media(max-width:600px){
+      :root{--gutter:16px;--r:16px}
+      .mobile-head{padding-block:8px}
+      .intro h1{white-space:normal}
+      .screen:has(iframe){background:#08091a}
+      .site{padding-block:17px}
+      h1{font-size:clamp(1.52rem,7.3vw,2.38rem);letter-spacing:-.045em}
+      .intro p{font-size:1rem;line-height:1.45}
+      h2{font-size:1.42rem;gap:8px}
+      h2 img{width:32px;height:32px}
+      .module-head{margin-bottom:13px;gap:6px}
+      .module-head button{font-size:.865rem;gap:6px;min-height:35px;padding:7px 10px}
+      .module-head button svg{width:15px;height:15px}
+      .wordmark{width:34%}
+      .poster{gap:5.8cqw}
+      .play{font-size:4.4cqw;padding-inline:4cqw;min-height:max(42px,11cqw);border-width:.55cqw;gap:1.5cqw;border-radius:2cqw}
+      .play svg{width:4.1cqw;height:4.1cqw}
+      .game-bar{padding:7px;gap:2px}
+      .game-bar .tool{padding-inline:8px;font-size:.87rem;gap:6px}
+      .game-bar .mini,.game-bar .tool{width:39px;min-height:39px}
+      .game-bar .tool:first-child{width:auto}
+      .game-bar .tool:nth-child(3) span,.bar-line{display:none}
+      .game-bar .primary{font-size:.85rem;min-height:37px;padding:7px 10px;gap:7px}
+      .game-bar .mini svg,.game-bar .tool svg{width:19px;height:19px}
+      .launch-notes a{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:8px}
+      .launch-notes strong,.launch-notes span{align-self:start}
+      .launch-notes strong{font-size:.85rem}
+      .launch-notes span{font-size:.78rem}
+      .launch-notes img{width:24px;height:24px}
+      .field-shot{gap:10px;padding:8px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+      .field-shot figcaption{font-size:.84rem}
+      #modes{margin-top:23px}
+      .mode-set{grid-template-columns:1fr;gap:11px}
+      .mode-set+.mode-set{margin-top:11px}
+      .mode{display:grid;grid-template-columns:39% 1fr;align-items:center;border-radius:14px}
+      .mode img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;border-radius:9px;margin-left:9px}
+      .mode .caption{padding:12px 10px 12px 21px}
+      .caption small{font-size:.89rem;margin-top:4px;line-height:1.4}
+      .caption strong{font-size:1.14rem}
+      .mode .caption svg{display:block;width:20px;height:20px;padding:3px}
+      .other-games{gap:8px}
+      .game-card{border-radius:10px}
+      .game-card .caption{padding:10px 3px;text-align:center}
+      .game-card .caption strong{font-size:clamp(.78rem,3.25vw,1.1rem);justify-content:center;line-height:1.18;overflow-wrap:anywhere}
+      .sequence li{grid-template-columns:35px 1fr;gap:5px 13px}
+      .sequence img{width:35px;height:35px}
+      .keys-panel,.practice,.column-copy,.match,.fix{padding:18px}
+      .switches button{padding:6px 3px}
+      .switches{gap:2px}
+      kbd{padding:3px 6px;min-width:24px}
+      th{font-size:.94rem}
+      summary{padding:15px 16px;font-size:1rem;gap:12px}
+      details p{padding-inline:16px}
+      dialog{padding:18px}
+      footer{gap:12px 18px}
+    }
+    @media(max-width:389px){
+      :root{--gutter:12px}
+      .game-bar .tool:first-child span,.module-head .action svg,.mode .caption svg{display:none}
+      .game-bar .tool:first-child{width:38px}
+      .module-head h2{font-size:1.27rem}
+      .module-head .action{font-size:.82rem}
+      .mini{width:37px}
+      .switches button{font-size:.82rem}
+      .game-card .caption strong{font-size:.77rem}
+    }
+    @supports not (font-size: 1cqw){
+      .poster{gap:clamp(16px,3vw,36px);padding-bottom:8px}
+      .wordmark{filter:drop-shadow(0 4px 0 #07091e8a)}
+      .play{
+        gap:9px;
+        min-height:44px;
+        padding:8px 21px;
+        border:3px solid #191325;
+        border-radius:12px;
+        font-size:clamp(1rem,2.7vw,2rem);
+        box-shadow:inset 0 3px #fff69a,0 5px #e97910,0 8px #1a1228;
+      }
+      .play svg{width:1em;height:1em}
+      .play:active{transform:skew(-8deg) translateY(3px)}
+    }
+    @media(prefers-reduced-motion:reduce){
+      :root{scroll-behavior:auto}
+      *,*::before,*::after{animation:none!important;transition:none!important}
+    }
+  
+    .page-context {
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      gap:14px;
+      margin:0 0 19px;
+    }
+    .trail {
+      display:flex;
+      align-items:center;
+      flex-wrap:wrap;
+      gap:5px 9px;
+      font-size:.88rem;
+      line-height:1.45;
+      color:#bbbdda;
+    }
+    .trail img { width:24px; height:24px; flex:none; }
+    .trail .separator { color:#958abc; }
+    .trail a:hover,.trail a:focus-visible { color:var(--aqua); }
+    .guide-search-button {
+      display:flex;
+      align-items:center;
+      gap:7px;
+      color:#d4cef1;
+      padding:7px 10px;
+      font-weight:600;
+      font-size:.89rem;
+      white-space:nowrap;
+      border:1px solid #3b395c;
+      border-radius:9px;
+    }
+    .guide-search-button:hover { background:#2c2949; border-color:#7872a3; }
+    .page-intro {
+      margin:0 0 28px;
+      padding:0 0 22px;
+      border-bottom:1px solid #373751;
+    }
+    .page-intro h1 {
+      white-space:normal;
+      text-wrap:balance;
+      max-width:27ch;
+      text-shadow:none;
+      font-size:clamp(2.08rem,4vw,3.55rem);
+      line-height:1.07;
+      padding-inline-start:14px;
+      border-inline-start:4px solid var(--glow);
+    }
+    .page-lede {
+      margin:13px 0 0;
+      max-width:72ch;
+      font-size:clamp(1rem,1.3vw,1.14rem);
+      line-height:1.62;
+      color:#d8daee;
+    }
+    .article-content {
+      display:grid;
+      gap:clamp(22px,3.2vw,41px);
+    }
+    .article-row {
+      min-width:0;
+      align-items:start;
+      display:grid;
+      grid-template-columns:minmax(0,1fr);
+      gap:clamp(14px,2.5vw,28px);
+    }
+    .article-row[data-columns="2"] { grid-template-columns:minmax(0,1fr) minmax(0,1fr); }
+    .article-row.view-briefing[data-columns="2"],.article-row.view-setup[data-columns="2"],
+    .article-row.view-workshop[data-columns="2"],.article-row.view-experiment[data-columns="2"] {
+      grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);
+    }
+    .article-row.view-illustration[data-columns="2"] {
+      grid-template-columns:minmax(0,.86fr) minmax(0,1.14fr);
+      align-items:center;
+    }
+    .article-row.view-scene[data-columns="2"] {
+      grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);
+      align-items:center;
+    }
+    .article-row.view-reading .article-column { max-width:79ch; }
+    .article-column { display:grid; min-width:0; gap:clamp(17px,2.1vw,27px); }
+    .guide-block { min-width:0; }
+    .guide-block h2 {
+      display:flex;
+      align-items:flex-start;
+      gap:9px;
+      margin:0 0 13px;
+      font-size:clamp(1.38rem,2.12vw,2.13rem);
+      line-height:1.14;
+      text-wrap:balance;
+      text-transform:none;
+    }
+    .guide-block h2 img {
+      margin-top:.08em;
+      flex:none;
+      width:clamp(24px,2.8vw,31px);
+      height:auto;
+    }
+    .guide-block h3 {
+      margin:0 0 6px;
+      font:700 1rem/1.4 Inter,system-ui,sans-serif;
+      text-transform:none;
+    }
+    .guide-block p + p { margin-top:13px; }
+    .guide-block p a,.guide-block dd a { color:#c8bbff; text-decoration:underline; text-underline-offset:3px; }
+    .guide-block.read p,.view-policy .guide-block p,.view-legal .guide-block p { max-width:72ch; }
+    .view-scene .guide-block.read { border-left:2px solid #4c4c70; padding-left:clamp(12px,2vw,24px); }
+    .view-practice .guide-block.coach,.view-experiment .guide-block.lab,.view-review .guide-block.coach,
+    .view-workshop .guide-block.coach,.procedure-block {
+      padding:clamp(15px,2.1vw,24px);
+      background:#1b203b;
+      border:1px solid #3c4b70;
+      border-radius:15px;
+    }
+    .note {
+      padding:13px 16px;
+      border:1px solid #4a416e;
+      border-inline-start:3px solid var(--glow);
+      border-radius:0 13px 13px 0;
+      background:#211c39;
+    }
+    .note h2 { font-size:clamp(1.14rem,1.65vw,1.56rem); margin-bottom:8px; }
+    .run {
+      list-style:none;
+      counter-reset:steps;
+      margin:0;
+      padding:0;
+      display:grid;
+      gap:12px;
+    }
+    .run li {
+      counter-increment:steps;
+      position:relative;
+      padding:1px 0 10px 37px;
+    }
+    .run li::before {
+      content:counter(steps);
+      position:absolute;
+      inset:1px auto auto 0;
+      width:25px;
+      height:25px;
+      border-radius:8px;
+      display:grid;
+      place-items:center;
+      color:#f1eaff;
+      font-size:.82rem;
+      font-weight:700;
+      background:color-mix(in srgb,var(--glow) 36%,#272341);
+    }
+    .run li:not(:last-child) { border-bottom:1px solid #55537567; }
+    .run strong { display:block; color:#f5efff; line-height:1.4; }
+    .run p { margin-top:5px; }
+    .view-sequence .run {
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:12px;
+    }
+    .view-sequence .run li {
+      border:1px solid #504775;
+      border-top:3px solid var(--glow);
+      border-radius:13px;
+      background:#211e39;
+      padding:14px 12px 13px 45px;
+    }
+    .view-sequence .run li::before { inset:14px auto auto 11px; }
+    .feature-grid { display:grid; gap:10px; }
+    .feature-grid article {
+      padding:clamp(13px,1.8vw,19px);
+      border:1px solid #444465;
+      border-radius:13px;
+      background:#211f3c;
+    }
+    .feature-grid article:nth-child(2) { background:#202c42; border-color:#465770; }
+    .feature-grid article:nth-child(3) { background:#29213a; border-color:#594367; }
+    .article-row[data-columns="1"] .option-board .feature-grid {
+      grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+    .article-row[data-columns="1"] .option-board .feature-grid.compact-options {
+      grid-template-columns:repeat(2,minmax(0,1fr));
+    }
+    .table-wrap {
+      overflow:auto;
+      border:1px solid #43466b;
+      border-radius:13px;
+    }
+    .guide-table { width:100%; margin:0; background:#16182e; }
+    .guide-table th,.guide-table td {
+      text-align:left;
+      font-size:.95rem;
+      line-height:1.45;
+      padding:11px 13px;
+      color:#e0e3f7;
+      border-bottom:1px solid #373b56;
+      overflow-wrap:anywhere;
+    }
+    .guide-table tr:last-child td,.guide-table tr:last-child th { border-bottom:0; }
+    .guide-table thead th { background:#302b51; color:#fff; border-bottom:1px solid #58517d; }
+    .guide-table tbody tr:nth-child(even) { background:#1c1e36; }
+    .guide-table tbody th { font-weight:700; }
+    .guide-table a { color:#c8bcff; text-decoration:underline; text-underline-offset:3px; }
+    .guide-filter { margin:0 0 12px; max-width:44ch; }
+    .guide-filter label { display:block; font-weight:600; margin-bottom:5px; }
+    .guide-filter output { display:block; color:#bec0da; font-size:.86rem; margin-top:6px; }
+    .score-form { margin-top:13px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; align-items:center; }
+    .score-form label { font-size:.9rem; font-weight:600; }
+    .score-form input { margin-top:4px; }
+    .score-form output { color:var(--aqua); font-weight:700; }
+    .guide-figure {
+      min-width:0;
+      width:min(100%,380px);
+      margin-inline:auto;
+      display:grid;
+      gap:8px;
+      padding:7px 7px 10px;
+      border-radius:12px;
+      border:1px solid #424561;
+      background:#191a30;
+    }
+    .guide-figure img { width:100%; aspect-ratio:16/9; object-fit:contain; height:auto; border-radius:8px; background:#11162b; }
+    .guide-figure figcaption { font-size:.87rem; color:#c2c6e0; padding:0 4px; }
+    .interface-detail {
+      grid-template-columns: minmax(0, 7rem) minmax(0, 1fr);
+      align-items: center;
+      width: min(100%, 380px);
+      padding: 10px;
+    }
+    .interface-detail img {
+      aspect-ratio: 1;
+      padding: 9px;
+      background: radial-gradient(ellipse at 38% 30%, #2b3c67, #171c35 74%);
+    }
+    .equipment-atlas { background:var(--panel); }
+    .equipment-atlas > p { max-width:66ch; margin:.6rem 0 1.1rem; }
+    .equipment-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; }
+    .equipment-sample {
+      --equipment-tone:#51d8f6;
+      --equipment-glow:#25435d;
+      display:grid;
+      grid-template-rows:auto 1fr;
+      min-width:0;
+      margin:0;
+      overflow:hidden;
+      border:1px solid #444769;
+      border-radius:14px;
+      background:#10162c;
+    }
+    .equipment-sample[data-accent="rose"] { --equipment-tone:#ffa1c5; --equipment-glow:#57304f; }
+    .equipment-sample[data-accent="gold"] { --equipment-tone:#ffcf77; --equipment-glow:#50402c; }
+    .equipment-sample[data-accent="lilac"] { --equipment-tone:#c5afff; --equipment-glow:#403670; }
+    .equipment-preview {
+      display:grid;
+      place-items:center;
+      aspect-ratio:3/2;
+      border-bottom:2px solid var(--equipment-tone);
+      background:radial-gradient(ellipse at 50% 30%,var(--equipment-glow),#1d2240 78%);
+    }
+    .equipment-preview img { width:80%; height:100%; min-height:0; max-height:130px; padding:10px; object-fit:contain; }
+    .equipment-sample figcaption { padding:12px; font-size:.9rem; }
+    .equipment-sample h3 { margin:0 0 .45rem; font-size:1.04rem; line-height:1.2; }
+    .equipment-sample h3 a { color:var(--equipment-tone); text-underline-offset:.2em; }
+    .equipment-sample p { margin:0; line-height:1.45; }
+    @media(max-width:1150px) { .equipment-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+    @media(max-width:360px) { .equipment-grid { grid-template-columns:1fr; } }
+    .guide-figure.diagram { background:#181932; width:min(100%,415px); }
+    .article-row.view-instruction .guide-figure.diagram {
+      max-width:610px;
+      width:100%;
+      grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+      align-items:center;
+      padding:9px;
+    }
+    .phase-list { display:flex; flex-wrap:wrap; gap:4px 8px; margin-top:5px; }
+    .phase-list span { color:#d8cef5; font-size:.78rem; }
+    .phase-list span + span::before { content:"·"; margin-right:8px; color:var(--aqua); }
+    .linked-block { margin-top:29px; border-top:1px solid #40415b; padding-top:15px; }
+    .linked-block h2 { font-size:1.08rem; margin:0 0 8px; text-transform:none; }
+    .linked-block > div { display:flex; flex-wrap:wrap; gap:6px 13px; }
+    .linked-block a { color:#d3c5ff; padding:3px 0; font-size:.91rem; text-decoration:underline; text-underline-offset:.2em; }
+    .linked-block a:hover { color:#fff; }
+    .gallery-board { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+    .gallery-board.three { grid-template-columns:repeat(3,minmax(0,1fr)); }
+    .gallery-board a { display:flex; flex-direction:column; border:1px solid #454368; border-radius:13px; background:#222242; overflow:hidden; }
+    .gallery-board a:hover { border-color:var(--gold); }
+    .gallery-board img { width:100%; aspect-ratio:16/9; object-fit:cover; }
+    .gallery-board span { padding:11px 10px; font-weight:700; }
+    .game-catalog .gallery-board span { border-top:2px solid var(--glow); }
+    .directory { display:grid; gap:12px; grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .directory section { border:1px solid #39395c; background:#191b32; border-radius:11px; padding:14px; }
+    .directory ul { list-style:none; padding:0; display:grid; gap:7px; }
+    .directory a { color:#d2c7ff; }
+    .directory a:hover { text-decoration:underline; }
+    .notice-block { max-width:77ch; }
+    .detail-lines > div { border-bottom:1px solid #464461; padding:12px 0; }
+    .detail-lines > div:last-child { border:0; }
+    .detail-lines dt { color:#d8cfff; font-weight:700; margin-bottom:4px; }
+    .detail-lines dd { color:#d2d4e8; }
+    .view-legal .detail-lines > div {
+      display:grid;
+      grid-template-columns:minmax(0,1fr) minmax(0,3fr);
+      gap:12px;
+    }
+    .contact-options .page-lede a { color:#e3d7ff; }
+    .missing-route .recovery .feature-grid article { padding-bottom:18px; }
+    .arcade .screen { background:#10182b; }
+    .arcade .poster { gap:2.5cqw; background:radial-gradient(ellipse at center,#242f53,#0f132a); }
+    .arcade .poster > img { width:min(52%,415px); border:1px solid #6e6090; border-radius:14px; aspect-ratio:16/9; object-fit:cover; }
+    .arcade .game-bar .primary { margin-left:auto; }
+    .arcade .poster .play { min-height:max(42px,7.5cqw); }
+    .arcade .screen .frame-loading { z-index:1; }
+    @media(max-width:1000px) {
+      .guide-search-button { display:none; }
+    }
+    @media(max-width:850px) {
+      .gallery-board { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      .view-sequence .run li { padding-inline-start:13px; padding-top:43px; }
+    }
+    @media(max-width:680px) {
+      .article-content .article-row[data-columns="2"],.directory,.view-sequence .run,
+      .article-content .article-row[data-columns="1"] .option-board .feature-grid,
+      .article-content .article-row[data-columns="1"] .option-board .feature-grid.compact-options {
+        grid-template-columns:minmax(0,1fr);
+      }
+      .article-content { gap:24px; }
+      .page-context { margin-bottom:13px; }
+      .page-intro { margin-bottom:22px; padding-bottom:16px; }
+      .page-intro h1 { font-size:clamp(1.9rem,7vw,2.55rem); }
+      .page-lede { margin-top:12px; }
+      .view-sequence .run li { padding:12px 12px 12px 45px; }
+      .guide-figure,.guide-figure.diagram { max-width:340px; }
+      .article-row.view-instruction .guide-figure.diagram { grid-template-columns:minmax(0,1fr); max-width:340px; }
+      .guide-table th,.guide-table td { padding:9px 7px; font-size:.88rem; }
+      .gallery-board.three { gap:7px; }
+      .gallery-board.three span { padding:8px 6px; font-size:.8rem; }
+      .arcade .poster > img { border-radius:8px; }
+      .view-legal .detail-lines > div { grid-template-columns:minmax(0,1fr); gap:0; }
+    }
+
+    .inner-footer { margin-top:32px; border-top:1px solid #ffffff1d; padding:17px 0 4px; }
+    .inner-footer nav { display:flex; flex-wrap:wrap; gap:7px 17px; }
+    .inner-footer nav a { color:#d4ccef; padding:5px 0; font-size:.91rem; }
+    .inner-footer nav a:hover { color:white; text-decoration:underline; }
+    .global-more { margin:8px 5px 2px; border:1px solid #403c61; border-radius:10px; background:#1c1c35; }
+    .global-more summary { font-weight:600; font-size:.925rem; padding:9px 11px; }
+    .global-more a { min-height:40px; font-size:.9rem; padding:5px 11px; }
+    @media(min-width:1001px) and (max-height:780px) {
+      .nav > a { min-height:43px; }
+      .global-more summary { padding:6px 11px; }
+    }
+
+    .ad-slot { min-width:0; margin-block:18px; }
+    .intro .ad-slot { grid-column:1/-1; }
+    .intro:has(.ad-fixed:not([hidden])) { row-gap:0; }
+    .ad-fixed {
+      padding-block:80px;
+      text-align:center;
+      background:#11142b;
+      border-radius:var(--r);
+    }
+    .ad-fixed .adsbygoogle { vertical-align:top; }
+    .ad-slot:has(> .adsbygoogle[data-ad-status="unfilled"]) { display:none; }
+    .ad-slot[data-ad-placement="before-player"] + #player:not(:fullscreen):not(.expanded) {
+      margin-top:150px;
+    }
+    .ad-slot[data-ad-placement="before-player"]:has(> .adsbygoogle[data-ad-status="unfilled"]) + #player:not(:fullscreen):not(.expanded) {
+      margin-top:0;
+    }
+
+  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7305083056611385" crossorigin="anonymous"></script>
+</head>
+<body class="guide-page tunnel-routes" style="--glow:#a65ed7">
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="position:absolute;width:0;height:0">
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M5 3.9c0-1.5 1.6-2.3 2.9-1.6l13.3 8.1a1.9 1.9 0 0 1 0 3.2L7.9 21.7C6.6 22.4 5 21.6 5 20Z"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+    <symbol id="i-keys" viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="3"/><path d="M5 8.5h.1m4.5 0h.1m4.5 0h.1m4.5 0h.1M5 12h.1m4.5 0h.1m4.5 0h.1m4.5 0h.1M8 15.6h8"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><path d="m8.2 10.5 7.6-4.1M8.2 13.5l7.6 4.1"/><circle cx="5.5" cy="12" r="3"/><circle cx="18.5" cy="5" r="3"/><circle cx="18.5" cy="19" r="3"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M3 9V4q0-1 1-1h5m6 0h5q1 0 1 1v5m0 6v5q0 1-1 1h-5m-6 0H4q-1 0-1-1v-5"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M2 8h6V2m8 0v6h6M2 16h6v6m8 0v-6h6"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24"><path d="M3 4v6h6M3.2 10A9 9 0 1 1 4 16"/></symbol>
+    <symbol id="i-config" viewBox="0 0 24 24"><path d="M4 6h6m5 0h5M4 12h2m5 0h9M4 18h9m5 0h2"/><circle cx="12.5" cy="6" r="2.2"/><circle cx="8.5" cy="12" r="2.2"/><circle cx="15.5" cy="18" r="2.2"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.7"/><rect x="14" y="3" width="7" height="7" rx="1.7"/><rect x="3" y="14" width="7" height="7" rx="1.7"/><rect x="14" y="14" width="7" height="7" rx="1.7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24"><path d="M3 5h2c5 0 8 14 14 14h2m-4-4 4 4-4 4M3 19h2c2 0 3.6-2 5-4.3M14 9c1.4-2.3 2.5-4 5-4h2m-4-4 4 4-4 4"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mobile-head">
+    <button class="mini" id="open-menu" aria-label="Open menu" aria-expanded="false" aria-controls="navigation"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+    <a href="/" class="type-mark" aria-label="1v1.LOL home">1<b>v</b>1.LOL</a>
+    <button class="mini" data-search aria-label="Search site" aria-haspopup="dialog" aria-controls="guide-search"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+  </header>
+  <div class="scrim" hidden></div>
+  <div class="site">
+    <aside class="rail" id="navigation" aria-label="Game navigation">
+      <div class="rail-upper">
+        <button class="rail-close mini" aria-label="Close menu"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+        <a class="brand" href="/" aria-label="1v1 LOL Unblocked home">
+          <span class="type-mark">1<b>v</b>1.LOL</span><span class="brand-stripe">UNBLOCKED</span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="/"><img src="/assets/icons/pad.webp" width="32" height="32" alt="" decoding="async">Play Now</a>
+          <a href="/game-modes.html"><img src="/assets/icons/swords.webp" width="32" height="32" alt="" decoding="async">Game Modes</a>
+          <a href="/how-to-play.html"><img src="/assets/icons/book.webp" width="32" height="32" alt="" decoding="async">How to Play</a>
+          <a href="/controls.html"><img src="/assets/icons/keys.webp" width="32" height="32" alt="" decoding="async">Controls</a>
+          <div class="nav-rule"></div>
+          <a href="/building.html" aria-current="location"><img src="/assets/icons/brick.webp" width="32" height="32" alt="" decoding="async">Building</a>
+          <a href="/weapons.html"><img src="/assets/icons/target.webp" width="32" height="32" alt="" decoding="async">Weapons</a>
+          <a href="/tips-and-tricks.html"><img src="/assets/icons/bulb.webp" width="32" height="32" alt="" decoding="async">Tips &amp; Tricks</a>
+          <div class="nav-rule"></div>
+          <a href="/faq.html"><img src="/assets/icons/faq.webp" width="32" height="32" alt="" decoding="async">FAQ</a>
+          <a href="/games-like-1v1-lol.html"><img src="/assets/icons/stick.webp" width="32" height="32" alt="" decoding="async">Similar Games</a>
+<details class="global-more"><summary>More guides</summary><a href="/keybinds.html">Keybinds</a><a href="/play-with-friends.html">Play with Friends</a><a href="/practice-routine.html">Practice Routine</a><a href="/game-not-loading.html">Game Not Loading</a><a href="/sitemap.html">Site Map</a></details>
+        </nav>
+      </div>
+    </aside>
+    <main id="main" tabindex="-1">
+      <div class="page-context">
+        <nav class="trail" aria-label="Breadcrumb">
+          <img src="/assets/icons/shield.webp" width="24" height="24" alt="" decoding="async">
+          <a href="/">Home</a><span class="separator" aria-hidden="true">/</span><a href="/building.html">Building</a><span class="separator" aria-hidden="true">/</span><span aria-current="page">Protected Tunneling</span>
+        </nav>
+        <button class="guide-search-button" data-search aria-haspopup="dialog" aria-controls="guide-search"><svg aria-hidden="true"><use href="#i-search"/></svg>Search site</button>
+      </div>
+      <header class="page-intro">
+        <h1>Protected Tunneling in 1v1 LOL</h1>
+        <div class="ad-slot ad-fixed" data-ad-placement="after-h1" hidden>
+            <!-- 1-v-1-lol-unblocked.github.io-1 -->
+            <template>
+              <ins class="adsbygoogle"
+                   style="display:inline-block; min-width:580px; max-width:580px; width:580px; height:400px;"
+                   data-ad-client="ca-pub-7305083056611385" data-ad-slot="2698812966"></ins>
+            </template>
+            <script>
+              (() => {
+                const wrapper = document.currentScript.parentElement;
+                const column = wrapper.parentElement;
+                const template = wrapper.querySelector('template');
+
+                function fitAd() {
+                  wrapper.hidden = column.clientWidth < 580;
+                  if (wrapper.hidden || !template.isConnected) return;
+                  template.replaceWith(template.content);
+                  (window.adsbygoogle = window.adsbygoogle || []).push({});
+                }
+
+                fitAd();
+                if ('ResizeObserver' in window) new ResizeObserver(fitAd).observe(column);
+                else window.addEventListener('resize', fitAd);
+              })();
+            </script>
+          </div>
+        <p class="page-lede">A tunnel only helps while it moves you somewhere useful. Look for a safe destination first. Spend the pieces that cover the current side or keep you from dropping. Leave enough time and space to open the end without being trapped by your own floor.</p>
+      </header>
+      <div class="article-content" data-layout="tunnel-routes">
+      <div class="article-row view-briefing" data-columns="2">
+<div class="article-column">
+<section class="guide-block procedure-block tunneling-routes">
+  <h2><img src="/assets/icons/compass.webp" width="31" height="31" alt="" decoding="async">A straight run, a turn, a drop</h2>
+  <ol class="run"><li><strong>Straight</strong><p>Put cover toward the active threat before you advance. Keep the view on the next tile long enough to confirm the floor and overhead piece are where you expect them.</p></li><li><strong>Diagonal</strong><p>Choose the new side a tile early. Put a piece at the corner where both directions can see you, then turn. A small sideways move at the end can break sight more cheaply than raising the entire tunnel.</p></li><li><strong>Down a level</strong><p>Verify the landing is open and has cover. A drop shortens the time you’re visible from above, but it’s hard to reverse if the next floor is already owned by an opponent.</p></li></ol>
+</section>
+</div>
+<div class="article-column">
+<figure class="guide-figure diagram path-tunneling" aria-label="Route changes under cover"><img src="/assets/guide/tunneling-diagram.webp" alt="Route changes under cover. Straight lane; Guard the turn; Check the new exit; Drop; Clear landing" width="768" height="432" loading="lazy" decoding="async"><figcaption>Route changes under cover<div class="phase-list"><span>Straight lane</span><span>Guard the turn</span><span>Check the new exit</span><span>Drop</span><span>Clear landing</span></div></figcaption></figure>
+</div>
+</div>
+      <div class="article-row view-illustration" data-columns="2">
+<div class="article-column">
+<figure class="guide-figure image-20"><img src="/assets/guide/1v1-lol-corridor-with-ramp.webp" alt="Gameplay from the original trailer showing a lane beside a large ramp." width="768" height="432" loading="lazy" decoding="async"><figcaption>Gameplay from the original trailer showing a lane beside a large ramp.</figcaption></figure>
+</div>
+<div class="article-column">
+<section class="guide-block read tunneling-scene">
+  <h2><img src="/assets/icons/book.webp" width="31" height="31" alt="" decoding="async">Keep a second exit in view</h2>
+  <p class="copy">You follow a straight build toward safety, but someone at the end puts up their own wall. Trying to edit straight through won’t work while they control it. Stop before their tile. Look for a side where you can stay inside the zone and use a piece you control to leave. Give up one tile of progress if it keeps you from getting stuck at their doorway.</p>
+</section>
+</div>
+</div>
+      <div class="ad-slot ad-responsive" data-ad-placement="in-article">
+          <!-- 1-v-1-lol-unblocked.github.io-2 -->
+          <ins class="adsbygoogle" style="display:block"
+               data-ad-client="ca-pub-7305083056611385" data-ad-slot="6031553318"
+               data-ad-format="auto" data-full-width-responsive="true"></ins>
+          <script>(window.adsbygoogle = window.adsbygoogle || []).push({});</script>
+        </div>
+      <div class="article-row view-support" data-columns="2">
+<div class="article-column">
+<section class="guide-block coach tunneling-drill">
+  <h2><img src="/assets/icons/timer.webp" width="31" height="31" alt="" decoding="async">Practice the exit without the zone</h2>
+  <p class="copy">Walk two tiles with only one exposed side. Next run, add one diagonal turn and use the far exit to return to the starting point. Then rehearse a separate one-level drop with the landing in view. If you can’t see where you’ll land before you step off, change the route and try again.</p>
+</section>
+<section class="guide-block note tunneling-note">
+  <h2><img src="/assets/icons/bulb.webp" width="31" height="31" alt="" decoding="async">Take it into a match</h2>
+  <p class="copy">Set <a href="/floors-and-cones.html">floor and roof placement</a> before running the test quickly. In <a href="/zone-wars.html">Zone Wars</a>, use the shortest route that covers the dangerous side. In a <a href="/endgame.html">final circle</a>, a short path that leaves options on both sides is often more useful than a full boxed lane.</p>
+</section>
+</div>
+<div class="article-column">
+<figure class="guide-figure interface-detail visual-20"><img src="/assets/guide/1v1-lol-classic-door-edit-symbol.webp" alt="The original 1v1.LOL Classic door edit symbol" width="212" height="240" loading="lazy" decoding="async"><figcaption>A door can mark a deliberate exit at the end of a route. Pick the side it opens onto before committing to the turn.</figcaption></figure>
+</div>
+</div>
+      </div>
+      <nav class="linked-block" aria-label="Related guides"><h2>Related guides</h2><div><a href="/zone-wars.html">Zone Wars</a><a href="/floors-and-cones.html">Floors and Cones</a><a href="/endgame.html">Final Circle Decisions</a></div></nav>
+      <footer class="inner-footer">
+        <b>1v1.LOL Unblocked</b>
+        <nav aria-label="Site information"><a href="/">Play</a><a href="/how-to-play.html">How to Play</a><a href="/faq.html">FAQ</a><a href="/privacy-policy.html">Privacy Policy</a><a href="/terms-of-use.html">Terms of Use</a><a href="/dmca.html">DMCA</a><a href="/contact.html">Contact</a><a href="/sitemap.html">Site Map</a></nav>
+        <!--LiveInternet counter-->
+        <a href="https://www.liveinternet.ru/click" target="_blank" rel="noopener noreferrer"
+           aria-hidden="true" tabindex="-1" style="position:absolute">
+          <img id="licntA6A1" width="0" height="0" style="border:0" title="LiveInternet" alt=""
+               src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAEALAAAAAABAAEAAAIBTAA7">
+        </a>
+        <script>
+          (function (doc, display) {
+            const counter = doc.getElementById("licntA6A1");
+            if (!counter) return;
+            const screenInfo = display
+              ? ";s" + display.width + "*" + display.height + "*" + (display.colorDepth || display.pixelDepth)
+              : "";
+            counter.src = "https://counter.yadro.ru/hit?t45.8;r" + escape(doc.referrer) + screenInfo
+              + ";u" + escape(doc.URL) + ";h" + escape(doc.title.substring(0, 150)) + ";" + Math.random();
+          })(document, typeof screen === "undefined" ? null : screen);
+        </script>
+        <!--/LiveInternet-->
+      </footer>
+    </main>
+  </div>
+  <dialog id="guide-search" aria-labelledby="guide-search-title">
+    <div class="row"><h2 id="guide-search-title">Search site</h2><button type="button" class="mini" id="close-search" aria-label="Close search"><svg aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <label class="visually-hidden" for="query">Search the site</label>
+    <input type="search" id="query" placeholder="Try a game mode, weapon or control" autocomplete="off" autofocus>
+    <p id="search-status" role="status"></p>
+    <div class="results" id="results"></div>
+  </dialog>
+  <script>
+  (() => {
+    const rail = document.querySelector('.rail');
+    const openButton = document.querySelector('#open-menu');
+    const closeButton = rail.querySelector('.rail-close');
+    const scrim = document.querySelector('.scrim');
+    const background = document.querySelectorAll('.mobile-head, .skip, main');
+    const narrow = matchMedia('(max-width: 1000px)');
+
+    function setMenu(open, restoreFocus = true) {
+      rail.classList.toggle('visible', open);
+      document.body.classList.toggle('menu-open', open);
+      openButton.setAttribute('aria-expanded', String(open));
+      scrim.hidden = !open;
+      for (const element of background) element.toggleAttribute('inert', open);
+      if (open) {
+        rail.setAttribute('role', 'dialog');
+        rail.setAttribute('aria-modal', 'true');
+        closeButton.focus({ preventScroll: true });
+      } else {
+        rail.removeAttribute('role');
+        rail.removeAttribute('aria-modal');
+        if (restoreFocus && narrow.matches) openButton.focus({ preventScroll: true });
+      }
+    }
+
+    openButton.addEventListener('click', () => setMenu(true));
+    closeButton.addEventListener('click', () => setMenu(false));
+    scrim.addEventListener('click', () => setMenu(false));
+    rail.addEventListener('click', event => {
+      if (!rail.classList.contains('visible') || !event.target.closest('a') ||
+          event.ctrlKey || event.altKey || event.metaKey || event.shiftKey) return;
+      setMenu(false);
+    });
+    narrow.addEventListener('change', () => {
+      if (rail.classList.contains('visible')) setMenu(false);
+    });
+    document.addEventListener('keydown', event => {
+      if (!rail.classList.contains('visible')) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        setMenu(false);
+      }
+      if (event.key === 'Tab') {
+        const links = [...rail.querySelectorAll('a[href], button, summary')].filter(element => {
+          const collapsed = element.closest('details:not([open])');
+          return !element.hidden && (!collapsed || element === collapsed.querySelector('summary'));
+        });
+        const first = links[0];
+        const last = links[links.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+  })();
+  (() => {
+    const dialog = document.querySelector('#guide-search');
+    const query = document.querySelector('#query');
+    const results = document.querySelector('#results');
+    const status = document.querySelector('#search-status');
+    const normalize = text => text.toLowerCase().normalize('NFKD')
+      .replace(/[\u0300-\u036f'’]/g, '')
+      .replace(/\b1v1[.\s]*lol\b/g, '1v1 lol')
+      .replace(/[^a-z0-9]+/g, ' ').trim();
+    const tokens = text => normalize(text).split(' ').filter(Boolean);
+    const index = [["/","1v1 LOL Unblocked","pad","Play 1v1 LOL Unblocked free in your browser. Join a 1v1 Clash, try Battle Royale or warm up in Free Build. Check the controls and play in fullscreen.","play 1v1 lol classic online free","1v1 LOL  Unblocked   Game Modes  How to Play 1v1.LOL  1v1 LOL Controls & Practice  5-minute warm-up  Building & Editing  Pick for the Next Shot  What Cost You the Round? “I built past them.” “I had the wrong slot.” “The zone caught me.”  If 1v1 LOL Won’t Start  Player FAQ  Games Like 1v1 LOL","1v1 lol unblocked play in your browser for free now opens classic choose reloaded player settings online matchmaking search site opening the game window controls share fullscreen enable javascript to start guide and are available below pick a mode keyboard mouse check stuck load or queue modes more clash face one opponent this when you want straight duel battle royale find loadout move with shrinking zone build practice placing editing pieces at own pace box fight tight builds where single edit can open shot wars late forces everyone aim trainer work on tracking target switches without how cover while someone is shooting walls block lane ramps get above it edits way through piece control ends eliminates other keep first round simple if wall buys enough time bring weapon back out did its job taller once that switch feels natural lobby press confirm button inside try bearings youre ready angle put between step edge then decide whether stay there take ramp youll have better idea before climb finish exchange leave tuck stops hear go up repeat same peek movement combat building camera w s d look around jump space release cursor esc weapons fire left click slots 1 2 3 4 cycle scroll wheel reload r common binds q e floor roof v f place select tile g these key places wrong custom layouts differ 5 minute warm timer into current drill shows count rep only crosshair next would be min reset swap shoot 05 00 but traps corner need an exit changes stand center makes small set across side stop short of top use landing commit bridge gap add down underneath drop might seal square test middle standing just line stepping youve got worth keeping grid never appears bind who owns about cross behind so spend exposed aiming bar rotation close range gun slot reach moving shotgun doorway away hold wait shoulder staying another gives them theirs rifle street track burst they ground few rounds instant their breaks sniper distant scope watch will after firing change windows told what cost i built past both sides lost sight listen going again had strafing switching from ten times looking inventory caught me bit loot two lanes players still trading shots wont far empty fill call different fixes blank screen webgl message give arena visit loading changing restart under see warning graphics acceleration supported desktop reopen network device policy also prevent turn focus pointer trapped missed viewport cramped stays option has loaded friend join party let host match together faq downloading yes loads page chromebook too managed availability depends account enter as guest sign rank progress follow devices create code privately names appear starts does github older original service closed community options survive field pits against practicing shorter loop struggle safely fights phone guides web client designed browsers computer compatible games like buildnow gg shell shockers narrow contact"],["/#warm-up","Five-minute warm-up timer","timer","Time one minute of cover, two minutes of edits and two minutes of weapon swaps.","5 minute timer warmup warm-up","cover edit swap practice",""],["/how-to-play.html","How to Play 1v1 LOL","book","Learn how to play 1v1 LOL in your browser. Get through the guest lobby, check your controls and play a first duel you can learn from.","How to Play /how-to-play ","From the browser to your first duel A round you can review From lobby to rematch Decide what to change before your next round","open 1v1 lol in a desktop browser classic opens directly from play now if you want guest lobby and an online duel switch to reloaded player settings before enter get into the start unblocked wait for game window there is second button inside frame use let finish loading choosing mode on managed device network where allowed take empty minute pick free build or practice option list put wall front of landmark step its left then right notice which side gives view first return your weapon move one live exchange queue note opponent chooses at they climb straight ahead out their line deciding whether up hold ground point cover trying close distance suppose jump ramp hit gun comes useful bit happened took damage crossed top while blueprint was still selected rematch make swap earlier keep rest opening same so can tell change helped learn win exactly way landed shot after walked through unguarded were standing it position recreate even against different did wrong come ready selecting slot behind repeat approach stop sooner read controls reference when find yourself looking down keyboard dying round review narrow cause"],["/controls.html","1v1 LOL Controls","keys","Find the 1v1 LOL controls for moving, shooting, building and editing. Filter the keyboard reference and check which binds your browser build uses.","Controls /controls keyboard mouse WASD","Search the keyboard reference Find out which input is failing One click, three contexts Switching devices","start with movement one weapon slot and a wall you can add the rest after know which edition opened these keys are commonly documented reloaded starting binds check your in game settings switching builds or loading saved preset action common bind when need it move wasd test that build still works while holding direction look mouse click inside area first jump space an empty before match fire place left fires active edit receives slots 1 4 scroll use numbered specific reload r return to cover do ramp q e stop lane climb out of floor roof v f gap put piece overhead confirm g aim at own release pointer esc arena again resume aiming neither nor repeat key if menu owns dismiss see fullscreen focus escape changes screen state but places blueprint is select item hand try practice wrong appears open actual bindings on its reassigning without checking previous leave two shortcuts fighting for same finger equipped selected grid tile web client designed keyboard youre using native touch input controls guide gestures separately controller connected computer also change what treats as"],["/keybinds.html","1v1 LOL Keybinds for Building and Editing","hammer","Set up 1v1 LOL keybinds that stay reachable while you strafe. Test wall, ramp, edit and weapon inputs in a short sequence before a live round.","Custom Keybinds /keybinds ","Where to start Test a binding under load Hold and tap rehearsal Change one pair at a time Next adjustment","a key can feel fine in the lobby and still be awkward halfway through strafe use this page to test what you press while youre already moving keep your current layout visible until new one passes same drill on both sides wall edit these are two inputs youll want when other player controls tempo avoid assigning finger that is holding movement for position most often weapon return give close range slot reliable direct bind scrolling looking bar accidental scroll steps after enough bring up wrong item try review if it fails forward left then ramp reaches of pieces right floor whether stepping stops during swap at select confirm work from stance behind cover reload build cancel reach again hold direction tap piece switch check write down actions collide rebind less situation run table five clean row tell more than single quick attempt placement fixes access but consistently kills experimenting with alone mouse side buttons helpful them without squeezing pulling crosshair sideways compare peek old aim steadier keyboard thats good reason leave button free practice before change sensitivity changes once make hard miss came or an extra"],["/sensitivity.html","1v1 LOL Mouse Sensitivity Test","target","Tune 1v1 LOL mouse sensitivity with a turn test and a tracking test. Spot overshoot, compare ADS separately and keep changes small between trials.","Mouse Sensitivity /sensitivity ","Mark one comfortable sweep Change one thing between runs Two tests, one adjustment Interpret your two test runs When it feels random","a usable mouse sensitivity lets you turn to new wall without running off your mousepad and track target constantly correcting both matter in 1v1 lol start where are run the two tests below then adjust setting that actually caused trouble quiet practice area pick seam scenery at eye level with center of pad point roughly behind one comfortable sweep record whether lifted overshot or stopped short from same place on desk try other direction difference between directions can come space rather than settings aim trainer follow moving long enough see what hand does when reverses if crosshair keeps slipping past ends small decrease repeat out during normal turns increase free up preserve felt closest so have somewhere return test scoped down sights movement separately edition has its own multiplier building camera shot ask do different things across lane change changed decision reaches marker tracking stays steady keep value for few rounds improves but now lift finish common smaller retest miss returns after switching back baseline check position frame pacing before changing again travel barely changes screen alternates smooth choppy first corner misses even though feels right height touching"],["/play-with-friends.html","Play 1v1 LOL With Friends","speech","Set up a 1v1 LOL match with friends using the Reloaded party system. Confirm the code, choose a private duel and diagnose a party that won’t start.","Play with Friends /play-with-friends party private room invite code","A private duel from two browsers One host controls the launch When the roster looks wrong Make the rematch count","start the same browser edition on both computers before sharing a party code original service and community use different lobbies you can see which build is selected in player settings play page have one person host creates sends lobby directly to friend if as guest remember display name yours so neither mistakes roster join uses option enters compare names screens chooses mode public queue place two people separate matches even when they click at time choose duel an available custom match for private round agree whether its normal or specific practice drill launch faster rematch keep together instead of creating new after every result joins launches my rejected strip spaces around recreated current confirm it from hosts screen we but no arena opens back out without leaving interface lets chose group size test each device open by following loading guide third arrived room format starting changes full four try team box fight swap partners between rounds where only starts ramp other responds switch roles getting opening twice with sides reversed makes easier part clash habit change"],["/mobile-controls.html","1v1 LOL Touch Controls and Mobile Setup","pad","Check which 1v1 LOL versions support touch, then test movement, camera drag and build placement in landscape with a simple thumb layout.","Touch Controls /mobile-controls ","Keep the center of the view clear A lap across the test area What the screen is telling you For a laptop or Chromebook","the reloaded browser player on this site is intended for a computer with webgl and keyboard mouse mobile layout lets you read guides comfortably phone use checks below if youre playing native edition that actually has screen controls left thumb move shared view aim lane right camera actions without looking down start by walking around one stationary object shooting slips off movement area control inward allows it test short backward step too making circle only tests part of stick turn while your other moves pick an to pan until reaches center forward stops continues try shorter drag from different place check whether system gesture catching swipe edge separate placement aiming put wall moving then bring weapon back out keep buttons pressed in last two apart hit wrong twice again what see absent before or expecting touch support jumps during away gestures fingers cover target large toward corners adjustable everything stutters at same time compare symptoms low fps guide desktop thats where touches work menus but input fails once match starts pointer lock problem"],["/game-modes.html","1v1 LOL Game Modes Compared","swords","Compare 1v1 Clash, Battle Royale, Box Fight, Zone Wars, Free Build and Aim Trainer. Pick the 1v1 LOL mode that matches what you want to practice.","Game Modes /game-modes ","Pick by the type of pressure Two choices people mix up What you can isolate Before starting a custom room","the menu is easier to choose from if you start with question want answered by next match see how handle one person take a duel cant tell whether aiming or building problem split those skills into two practice runs mode who what sets pace it when test 1v1 clash rival repeatable opening and first exchange battle royale field of opponents zone loot choices positioning surviving after fight box nearby owned pieces closing small angles in tight cover wars moving boundary early leave under pressure free build your own which piece can place edit reliably aim trainer targets tracking target acquisition without decisions hand gets lost between an weapon slot already have right gun out but crosshair arrives late for several attempts at adds availability more travel depends on route get there no opponent placement openings routes browser room rules determine modes are offered some options custom lobbies so look public queue shows shorter list youre organizing group appropriate number people joined everyone before launches try short same goal stop falling off ramps count controlled exits directly crowded too many other reasons fail climb"],["/1v1-clash.html","1v1 Clash Openings and Counters","swords","Read three 1v1 Clash openings in 1v1 LOL. Counter the first ramp, handle a ground push and decide when to break contact instead of climbing.","1v1 Clash /1v1-clash ","Three openings to recognize First opening and response One duel, two useful resets Rematch focus","the first build tells you where your opponent wants fight to happen let their opening decide which of own routes stays available in a one on match can learn more from clean than desperate chase after youve already taken full hit they stack ramps move lane off climb look for exposed side or drop if route reaches before see it ends use protected leave base ramp stay low with gun out put piece between and sightline close distance keep second cover open so change direction crosshair follows place wall wait check whether theyre editing healing repositioning dont give them easy shot by standing directly front panel hold ground cross behind box up watch rival builds then disappears start aiming lose track instead committing another reset view foot have shadow appear down there meet level show above still take far other is trading shots both players know angle opposite while reloading pick an step back sight slow safety useful here repeating clear empty magazine try same twice against friend attempt alter only through shotgun timing once reach corner reliably player sees every time study how peek changes either shoulder"],["/battle-royale.html","1v1 LOL Battle Royale Guide","parachute","Plan a 1v1 LOL Battle Royale route from landing to the final circle. Choose loot near cover, take fights you can exit and move before the zone closes.","1v1 LOL Battle Royale /battle-royale ","Drop, loot, rotate Rotation between two positions The loot pile in the street The next decision","treat 1v1 lol battle royale as a sequence of positions good drop gets you one weapon and way out midgame fight ends where can move again if place is easy to enter but hard leave think about the next zone before cross into it on down pick two landing spots close enough switch between watch other players are falling roof with nearby street exit useful when contested spot gives only doorway back after your first pickup get cover check locate usable piece terrain player lands behind take route their view interrupted by buildings rather than sprinting longest moves which side has room boundary safer path early its still open crowded prepare short diagonal so obvious gate or ramp doesnt become in covered edge safe win at road theres loot right middle cuts across windows already closing mark item be picked up grab going for three pieces asks same angle twice who heard shots had time look over assume sightline were firing from another while theyre checking use loadout choices once have more options slots wars rehearse pressured travel final circle guide starts point handful left"],["/box-fight.html","Box Fight in 1v1 LOL","brick","Play 1v1 LOL Box Fight as a pair. Split wall pressure from angle control, call edits clearly and prepare a trade when one player steps through.","Box Fight /box-fight ","Split the jobs before contact Two roles at one tile A trade through the wrong panel Run two exchanges with four players When you lose ownership","two teammates standing at the same wall often give opponents shot twice separate your jobs one player works a panel and calls its state other watches where defender can escape or get clear that call when is yours youre opening it you need space to back out leave side of own tile free for move covering watch different angle position so see an opponent chase teammate without having walk through edit if lose sight doorway say before they commit front change exit behind both shared retreat first opens takes damage second steps window help gets hit from spot better reset starts with closing rebuilding stays ready in case somebody follows once injured under cover decide together whether reopen use short tell apart over game audio right describes close tells what now avoid repeating theyre here no players are staring walls have person start party custom room each pair name who covers play exchange then swap repeat positions still replay already stationed backing up enough time block piece control read belongs team edits resets practice exact opened"],["/zone-wars.html","Zone Wars Rotation Guide","compass","Learn when to rotate in 1v1 LOL Zone Wars. Compare an early route, a late crossing and a low path when someone controls the floor above you.","Zone Wars /zone-wars ","Three ways through pressure Compare lanes before the move Move before the next edit duel Check one habit for three rounds","zone wars forces you to travel while other players are already looking for a shot use the moving boundary choose when leave your cover builds in front of which level want take route it what can go wrong early on same next tile is open and player ahead busy someone see lane hold late behind movers their give useful covered path catches if that ends suddenly one lower above owns obvious drop land sealed or an opponents box high exposed edge middle piece ownership low check landing hear two fighting directly straight tunnel toward them may carry up wall then stall read near side build first pass underneath with place try attention each flat offset watch opposite as come out about square work closest safe actually reach ground helps after youve crossed stair cant finish before moves time spent still have call decide move destination no left plan got across but stuck run short profile movement pattern arrive different exit save final circle choices moment field gets smaller"],["/free-build.html","Free Build Practice in 1v1 LOL","hammer","Use Free Build in 1v1 LOL to test a wall, a climb and an edit in sequence. Learn which placement fails before you add speed or a live opponent.","Free Build /free-build ","Find a clean starting position The three-piece sequence Three-piece test Give a miss a name Add one constraint at a time","give your free build session a landmark and an end point running giant ramp into the sky tells you less than placing three specific pieces arriving with right weapon in hand choose can find again without resetting leave room to run route on both sides so stray wall doesnt make one easier begin same item selected each time that begins blueprint asks of hands motion walk diagonally toward place it check whether went between or appeared side meant move exit add protected stop before lip should have space reverse down step sideways onto floor if only is straight across top reset earlier window return own open small edit then piece smooth leaves staring at wrong slot still needs work diagonal approach this happens track as repeatedly appears tile away placement camera swings past landing aim works but switch direction twice when tell difference miss late swap quicker speed makes go missing pause first two steps reuse building reference climb fails rehearse angled entry next practice"],["/aim-trainer.html","1v1 LOL Aim Trainer Drills","target","Use the 1v1 LOL Aim Trainer for tracking and target switches. Log why shots miss and separate aim problems from movement or sensitivity changes.","Aim Trainer /aim-trainer ","Two tests with different jobs Score the cause of a miss Score the first attempt Compare first shots Review the most common mark Carry the result into one match","a round of aim trainer is most useful when you know what wanted to measure take one slow tracking test and where your crosshair has change targets keep the same weapon for both attempts mode lets follow crossing target move with part its path before shoot if always arrive behind it note that keeps passing at ends separately problems look like misses on results screen switch between two points start then another fire once wait until settles record whether first shot landed repeat less time settle second lands still counts as miss in this drill late arrival overshoot settling count clean hit watch during already slipping ahead switches after single new while sliding enter hits from repeatable run again changing setting arrivals dominate following little earlier sides sensitivity tests make small sight add deliberate pause how many shots recover result only transfers duel can movement step involved use rifle running opponent happen see anyone improve waits bring those ideas next match return so tell changed"],["/building.html","1v1 LOL Building Basics","brick","Choose the right 1v1 LOL building piece for each angle. Learn what walls, ramps, floors and cones block and practice placing them under pressure.","Building Basics /building ","Choose a piece by the space it changes Read the direction first A wall can hide two routes Test one placement from the seam Practice routes","a building piece is useful when it changes where you can stand or your opponent move look at the direction of threat first after placing make sure still have route and get weapon back out check placement wall shot reach across same level does cut angle meant to block ramp need way up slanted between stop under cover before top floor next safe step over gap flat support tile clear land on cone roof needs an overhead climb be blocked did close path yourself above below feet imagine are platform someone enters from side single buys time extending sideways lets leave pointing into other players line may both those pieces pointless use second opens this makes even lasts only moment in empty arena aim corner two positions youll see that build preview snap different simply because stepped center learn which part gives predictable with each often target spot seam ground keep for attempt read select lights adjust confirming if sits neighboring what changed take one around lane open place start then basic another floors cones steps depend try editing find panel again during"],["/wall-placement.html","Wall Placement in 1v1 LOL","shield","Place walls that actually block the shot in 1v1 LOL. Check the preview at corners, test sideways placement and keep an exit behind your cover.","Wall Placement /wall-placement ","Start with lines you can trace Test three lines of sight Recognize the miss Hold what you placed Follow the angle","when a shot comes from the side wall you place straight ahead can look right until step out and take same hit position piece across line between your rival next intend to stand near corner of floor tile choose spot where an opponent might be after they drop ramp that back toward player while imagining theyd shoot along on seam crosses if preview appears closer small verify again before spending at edge gives different options blocks more immediate angle farther useful plan move with it but leaves someone may walk around end front block lane turn above add cover overhead what happened placement fired left onto or behind its middle looked down over check use appeared reach align build stepping got boxed in leave exit doesnt depend editing their practice approach landmark center one each stop want defend see old work whether placed wrong stood outside floors cones view control covers walls open own get read peeking show"],["/ramp-rush.html","Ramp Rush in 1v1 LOL","lightning","Learn two 1v1 LOL ramp rush routes. Compare the open climb with a protected approach and pick the spot where you can return to your weapon safely.","Ramp Rush /ramp-rush ","Two approaches to the same corner Options at the upper edge The rival drops while you climb Run the climb twice","a ramp rush is move toward height with enough cover to arrive ready fight the first useful stop just below lip if you cant say where youll stand there or how leave climb needs one more decision open best when route short your rival looking elsewhere take edge and check landing staying exposed all way up gives them time follow from base protected start slightly off line they can see use wall another piece it removes that angle add floor need somewhere step across put protection helps reach next rather than placing pieces on every tile peek back down hear footsteps as second going level makes harder those ended at place still retreat under side of have weapon before turn corner opponent waiting stepping higher work but only top view different lane someone keeps shooting same low other exit depend for chain requires its hold falling into close range tried avoid name run disappears earlier puts feet free build then test entry against friend youre already stuck underneath their position retake instead climbing straight ledge"],["/floors-and-cones.html","Floors and Cones in 1v1 LOL","brick","Use floors and cones in 1v1 LOL to bridge gaps, cover a landing and interrupt a climb. Check that the tile you need stays open before editing.","Floors and Cones /floors-and-cones pyramid roof","Three tile reads Read the tile from two levels Coming down from height Bridge, shelter, leave Related pieces","a floor solves problem at your feet cone changes what fits in the tile above or ahead of you keep those two jobs separate when youre looking an unfamiliar build especially if about to drop into it theres gap next step preview across and look for support youll actually land on piece one can correct from ramp until run off edge player is watching check overhead space roof use side where they see around before move beneath rival taking obvious climb interrupt route placement available reach doesnt appear intended exit instead pushing that blind footing below shelter denial their path want level get behind box jump exact top down view hide whether nearest connects open sealed over safe only once have landing direction take afterward theirs dont make depend editing crossing add cover middle then far without dismantling bridge repeat with earlier compare which gives observer clear character how much leave practice controlled opening through tunneling adds walls same decision control explains happens opponent owns"],["/editing.html","Wall Edits and Resets in 1v1 LOL","hammer","Practice wall edits and resets in 1v1 LOL. Choose a window or a larger opening, test the sightline and finish behind cover after one shot.","Wall Edits and Resets /editing reset edit window","Pick an edit by what needs to pass A one-shot edit Find the side that covers you Run it forwards and backwards Share the opening","open an edit with a position and exit in mind youre changing what both players can see window you while standing the middle give away as much of your it reveals theirs use for still need small quick look or single shot way to stand side opening peek that gives different cover on each angle where exposed points from rival larger gap doorway movement out tile clear landing doesnt walk into their crosshair reset taking ending exposure correct owned piece aim at own panel select fire once one wall before entering check whether target enters sightline without big sidestep if have cross whole opened wrong place close move feet choosing another opponent pieces identical grid wont when expect bind lobby trying same input repeatedly is easy lose next back up step then switch weapon take practice repetition start thats already make first action movements matter crowded fight box call teammate crosses belongs other player control peeking guide compares sightlines even neither needs"],["/tunneling.html","Protected Tunneling in 1v1 LOL","shield","Build short protected tunnels in 1v1 LOL. Practice straight paths, diagonal turns and drops, then pick an exit that faces the next safe tile.","Protected Tunneling /tunneling ","A straight run, a turn, a drop Route changes under cover Keep a second exit in view Practice the exit without the zone Take it into a match","a tunnel only helps while it moves you somewhere useful look for safe destination first spend the pieces that cover current side or keep from dropping leave enough time and space to open end without being trapped by your own floor straight put toward active threat before advance view on next tile long confirm overhead piece are where expect them diagonal choose new early at corner both directions can see then turn small sideways move break sight more cheaply than raising entire down level verify landing is has drop shortens youre visible above but its hard reverse if already owned an opponent lane guard check exit clear follow build safety someone puts up their wall trying edit through wont work they control stop stay inside zone use give one of progress keeps getting stuck doorway walk two tiles with exposed run add far return starting point rehearse separate in cant youll land step off change route try again set roof placement running test quickly wars shortest covers dangerous final circle short path leaves options sides often full boxed"],["/high-ground-retakes.html","High Ground Retakes in 1v1 LOL","compass","Retake height in 1v1 LOL after a blocked ramp. Compare a side climb, a level reset and an approach from below when the top lane is covered.","High Ground Retakes /high-ground-retakes ","Three retakes from different positions Recover an angle first The high player has stopped moving Rehearse the route","when you lose height also some information before a retake work out where the other player can actually see may already have protected side that changes which step of climb puts in danger shift one tile away from blocked ramp add cover to exposed then take new finish at different edge your rival just held level reset move around structure current youre looking for safer or place has follow angle below under opponent would lean check floor belongs whom and choose next they drop lost break sight pick recheck climbing their but cant starting same again head left crosshair put wall on watch use approach until ends somewhere else if fresh committing theres no need every once high build winning platform give shot than continuing highest square safe stop ready weapon shorten mirror it both sides free ask friend hold known rush basics make cheaper movement steps between panels clash judge by position after"],["/piece-control.html","Piece Control in 1v1 LOL","brick","Read piece ownership in 1v1 LOL. Block the opponent’s path, keep your own escape tile open and practice taking a useful panel before the next peek.","Piece Control /piece-control ","Read the ownership around you Two routes through a box Work one side of a single box An ownership check with a partner Extend the drill","piece control means deciding where the next two steps can happen owning closest wall help a side panel or floor matter more if thats that decides who gets out its yours theirs front you choose when to open it watch for fast edit and avoid standing square give safer exit leave another path before fight starts roof protect interrupt move check whether they expose your level by editing their an opening tile keep available opponent holds of box have time see swing at enough space from put pressure makes them turn is taking gives something while view still on use one close rather than surrounding yourself with pieces cant quickly read theyve already claimed wanted dont stand against waiting own retreat step away advantage into chase also themselves take make adjacent tiles each player should different call which exits other change then say route anyone fires goal correct not placement missing target seam pickaxe guide trying under practice team version in"],["/weapons.html","1v1 LOL Weapons and Range Guide","target","Recognize the shotgun, assault rifle, sniper rifle and pickaxe from 1v1 LOL inventory icons. Compare when each one fits a peek or an open lane.","Weapons Guide /weapons ","Pick by range, cover and time How long is your opening? Read the next ten steps Pick the slot that covers your next move","think about the next shot you can take then check items your mode actually gives a through small opening has different window from one across road weapon stats and loadouts vary between builds modes so use distance timing in front of item useful when main tradeoff shotgun see nearby rival for moment may longer than stay exposed assault rifle watch someone cross open space tracking needs lane that stays visible sniper predict far away cover scope narrows what pickaxe need to interact with piece or gather materials where allows it close swap back brief distant repeat if youre approaching box might street first during stretch switch behind last this keeps available before step tight opponent runs out into instead previous choice is already hand putting all weapons neighboring slots be helpful but each slot still job reloads as well expect fire twice inside short learn which make second while have view at entrance keep ready know wall covers reload stepping build move range reach strafing same inventory work both ranges change crossing loadout choices decide find new rehearse switches lose by reaching wrong"],["/shotgun.html","Shotgun Timing in 1v1 LOL","fire","Land cleaner shotgun shots in 1v1 LOL. Set the crosshair before a peek, fire inside a short opening and reset behind cover before the next shot.","Shotgun Timing /shotgun ","The pace of one clean peek Short exposure, clear retreat You hit first and still lose Measure the first shot","a close range peek gives you small amount of time to shoot spend it on the shot select weapon and place crosshair while still have something between other player before exposure aim beside opening at height where expect see target give your character room step back with same movement input already use through fire once when can enough if they dont cross sightline let go walking all way out just longer look behind wall withdraw after firing reset own edit created view decide whether repeat angle know went in cover into one lands so stand wait for next opponent keeps their gun ready has move position cleaner sequence closes hit them push or take another side either choice distinct instead race from middle doorway is too far shotgun make sense fight closer work that distance starting doesnt commit staying practice five peeks each score point clean full return zero stay exposed peeking costs more steps switching first goes different slot try result box"],["/assault-rifle.html","Assault Rifle Tracking in 1v1 LOL","target","Use the assault rifle in 1v1 LOL to follow moving targets, fire through longer openings and reset your aim when an opponent cuts behind a build.","Assault Rifle /assault-rifle ","Across a lane The player crosses three gaps Diagnose a missed burst Improve one moment","get the crosshair moving with target before you start a long burst an assault rifle is most useful while player across visible space if they disappear behind wall youll need to predict next edge instead of tracking part can no longer see pick entry match their pace fire in gap read exit street runner goes past one garage then tree ramp first time them direction movement and short stay view when pass bring where could reappear leave enough ammunition follow stretch continuing spray into trunk has effect on timing after it youre opposite from your screen motion changes more quickly try same drill still taking slow sideways step second run badly issue may be combining aim rather than itself shots went what change shot later catch up sooner lands fall targets speed extending stationary land but strafing miss check relative during strafe use trainer falls placement problem waits appears very quiet lane whether sniper angle suits available cover better"],["/sniper.html","Sniper Angles in 1v1 LOL","compass","Choose safer sniper angles in 1v1 LOL. Predict where a player will peek, scope from cover and move to a fresh opening after taking the shot.","Sniper Angles /sniper scope scoped rifle","Read, scope, leave Rotate angles after the shot Is the roof worth this shot? The next position matters","use a sniper when the map gives you long predictable angle and your mode supplies one scope is useful for reading distant opening but it can leave unaware of players approaching own cover read before scoping find corner someone likely to cross twice position beside so small movement cuts line between their shot could happen wait until opponent close edge are watching window might be they pause build or check next tile visible trail behind once fire decide where watch from move different while still step waiting through reload in same slot them time look back b player stops on roof across only view side wide that exposes two other lanes out just far enough see if takes into open choose hold make target easier without making safer rules weapon actually received an empty lane take at fixed landmark how behaves distance then test moving changes builds single rule every scoped unreliable battle royale rotations zone started pushing were pattern trip angles keeps appearing short bursts ordinary rifle range work assault tracking another"],["/pickaxe.html","Pickaxe Use in 1v1 LOL","pick","Use the pickaxe in 1v1 LOL for a planned wall take or material gathering. Read ownership, watch for edits and switch before the opening is exposed.","Pickaxe /pickaxe ","Two reasons to have it out Decide before the swing What happens when the wall goes away? Choose an escape before you swing","the pickaxe can matter when a mode lets you gather materials or damage build using it also puts within reach of person on other side decide what youll do if piece disappears before start swinging in quiet lane use spot where see an approach step around corner stop have enough for your next move good resource gets worse as area empties zone closes pressure owned wall watch edit try one swing then look at and defenders movement theyre waiting behind with weapon ready take keep own cover check strike from edge opens swap retreat swings dead center panel breaks defender they all already gun out youre still holding time practice same cant get up entering gap stay exit is protected different timing work teammate covers agree watching surprised both stare forget tile to adjacent sight position its expose pick slot now front may those decisions so make while closed read placement leaves exposed control whether worth taking return switching"],["/loadout.html","1v1 LOL Loadout Choices","backpack","Build a useful 1v1 LOL loadout after landing. Pick a close-range slot, cover your next route and know when a weapon swap costs more than it gains.","Loadout Choices /loadout ","A practical inventory review Give each slot a job Two extra pickups in a bad spot Revisit the route","make the loadout fit where youre going useful items for crossing a town differ from you need to fight through two adjacent walls can usually decide which pickup matters by checking your current gaps rather than judging every weapon against tier list what have next why close range only rifle if cross open ground watch lane before other player is on top of and clear route option entering build cluster it covers first short angle after turn weapons similar distances an item that solves different problem in mode extra slot has separate job strong with awkward placement time behind cover reorder them get expected while moving corner specific utility loot pile offers gun but youd stop middle gap another already see keep pick when reach safe side or take without adding look at rotation inventory lose sight street same logic holds building one heal swap intact wall sense spending doorway give opponent easiest theyve seen all round battle royale guide leave matrix compares opportunities distance test access relying new order duel"],["/weapon-switching.html","Weapon Switching After Building in 1v1 LOL","lightning","Practice switching from a build to the right weapon in 1v1 LOL. Catch wrong slots early, swap under cover and repeat while moving both ways.","Weapon Switching /weapon-switching ","A switch drill you can score Close the build sequence What two sounds can tell you Four approaches that reveal different errors Refine the setup","decide on the weapon before you place piece in a quick exchange build and swap are one short sequence want to finish it still moving direction planned with gun meant bring out keep starting slot fixed stand behind wall same selected check number once then return that specific add step of movement repeat while holding left right watch whether your character stops during if only fails going way problem may be finger overlap key an opening take empty corner fire practice shot after clear edge score clean run see exposure make back cover select direct hear placement but cant remember switched hand center screen is better than inventory bar youre learning slow last enough result dependable pick up pace without changing slots scroll from record consistently skip position deliberate numbered selection can pattern easier correct layout through drill so unexpected tells something about input approach common failure look for walk lifts reach use different land adjacent off ramp leave lip appears small edit confirm blueprint custom keybinds fingers compete shotgun timing first loadout choices several items between rounds"],["/tips-and-tricks.html","1v1 LOL Tips and Round Review","bulb","Find out why you lose rounds in 1v1 LOL. Diagnose the mistake before the final shot and use a single repeatable change in the next rematch.","Tips and Tricks /tips-and-tricks ","Read the lead-up, not just the finish Work backward from the loss A useful replay without a recording Turn a replay into a rematch test Pick one specific drill","review the last moment when you still had two options thats often earlier than damage that ended round pick one thing could have done there play a rematch with exact change and decide whether it helped how worth checking for next time hit as came off ramp safe step before lip ready your gun someone pushed through wall edit or piece they owned on side exit open first shot missed crossed crosshair position saw them hold known at their likely height got stuck in rotation place leave cover destination fighting final previous exposure choice think of were behind after trade reload to take same angle if picked third option rival was already aiming write down peeked window gives something fight bad aim is too broad test try using language win won because an lane note protected feet while watched record observable match can different map will make sense decision example event stepped past selecting select under opening taking use outside panel reopened without reloading close placement movement youre caught between lanes peeking exposes much problem comes up several matches put short routine"],["/aiming.html","Crosshair Placement in 1v1 LOL","target","Put the crosshair where a 1v1 LOL opponent is likely to appear. Set the right height at corners, windows and ramp exits before you have to react.","Crosshair Placement /aiming ","Three sightlines to prepare From cover to expected target Look where the person comes out Walk the empty route","park the crosshair near edge next player could actually cross aiming at middle of a wall wastes time between their appearance and your shot aim useful leave little space for speed peek you expect doorway decide whether theyre likely to walk through it or briefly show shoulder hold tiny farther across gap fast crossing ramp lip height will reach if wait ground level youll have move vertically even when read route correctly an edited window find part opening where target becomes visible from position best point changes stand closer corner top opponent places disappears they can emerge blueprint animation draws attention hear go up shift higher take step that preserves cover rather than turning all way sky stay ready without following every piece place different ranges ask offsets test door close again lane while keeping steady get better sense how far into running moves before fire trace practice area each first contact out check much adjustment is needed after always past expected run sensitivity comparison arrive right lose on movement try rifle tracking trainer"],["/movement.html","Movement in 1v1 LOL","lightning","Practice movement for 1v1 LOL. Use strafing, pauses and short jumps to change the angle you expose without giving up cover or control of your next shot.","Movement /movement ","One approach, three speeds Keep a reversible approach When a jump gives you away Change the interval between two peeks","movement changes the line other player has to shoot along use a short strafe open or close an angle and longer move when youre changing positions make sure you know where can stop biggest distance cover isnt always useful one slow before edge take small step until first see crossing if sweep past at full speed it moment reverse get back in through exposed gap youve picked safe destination cross with purpose pause halfway decide what do give anyone watching lane simple target another exit available should let aim leave next side only gives wall your face walk different on attempt check settle behind jump every corner after two attempts begins hold height character appears top of try approach ground save for change level specific landing practice stepping off ramp instead jumping lip so ready weapon sooner around then return starting showing yourself again switch levels note was as left that tells whether pace also changed they could opening 1v1 clash high retakes way above is owned smaller movements single peeking"],["/peeking.html","Peeking Behind Cover in 1v1 LOL","shield","Learn how cover and camera angle affect peeks in 1v1 LOL. Compare both sides of a wall and measure how far you must step before you can fire.","Peeking Behind Cover /peeking ","Two positions at the same corner Compare from both views What your teammate actually sees Change one position at a time Adapt the panel","what the camera shows and your opponent can hit are separate questions use two sides of same wall with a friend compare who gets shot first angle distance from editions position all affect result close to you step out farther character before some lines open up this give short return safety if other player is take one check whether still blocks aim back it may read more crossing also leave space for another move between that tuck behind opening line exposed opponents lane have stand at far end practice checks left edge then right standing calls instant they see moving players repeat gives four observations without switching weapon sensitivity or range particular side safer in setup when its available rival already watching change favorable become trap as soon everyone expects pair tests comparison isolates effect on opposite both partner how much placement current cover has no sensible peek editing resets lets make smaller shotgun timing only once demand"],["/practice-routine.html","1v1 LOL Practice Routine","timer","Build a short 1v1 LOL practice routine around your weakest skill. Choose one drill, record clean reps and carry the change into a live round.","Practice Routine /practice-routine ","Match the session to a specific problem Give each run a job Assemble a short session Be specific about progress When the result is mixed","pick one action from your last match that you can improve without needing to win the next it might be returning weapon after a build finding side exit or aiming at ramp lip before player appears problem start with measure i placed right piece in wrong spot free known seam intended placements out of five fired late first peek aim trainer shot per target hits speeding up finished several fights same bad position round review and rematch whether took new once baseline isolate apply recheck establish run slow version three times notice which finishes smoothly loses correct slot add actual pressure if movement is part error repeat while walking direction keep fixed until identify conflicting input use take success condition into real exchange clean switch still counts even lose duel afterward youre working on wall rep ends when visible move doesnt require hit do easily turn drill an edit counting knockouts mixes timing cover other players choices gets worse change key older setting long enough compare more session successful name what changed decide works but fails every time see opponent reduce number decisions opening test as predictable response return practice included"],["/endgame.html","Final Circle Decisions in 1v1 LOL","parachute","Handle the final circle in 1v1 LOL Battle Royale. Choose a route for two or three players left and keep a second exit if the safe zone shifts.","Final Circle Decisions /endgame ","Two different endings Read the next move One open wall and a moving boundary Practice the final minute early","late in a battle royale round safe spot needs to do two jobs it has cover an immediate angle and put you within reach of your next move which role matters more depends on how many players are left where the boundary is about push them figure out whether or other player first if can stay under see crossing they need make show their step choose route that gives one position before final three check who fight youre start quick elimination still leaves exposed whoever waited opponents shooting each use window safer side area get weapon ready zone forces secure tile watch inside box near edge rival owns straight path off moment for level below sideways short protected tunnel buy but stop once have sight destination free exit dont spend rest adding pieces behind nobody take third could gone keep enough again after shot rehearse pressured crossings wars review led last circle always catches waiting useful change may be choosing earlier previous"],["/faq.html","1v1 LOL Unblocked FAQ","faq","Get answers about 1v1 LOL Unblocked, guest accounts, browser access, Classic and Reloaded. Find the next check when your version or lobby differs.","Frequently Asked Questions /faq ","Browser and network access Find the right type of answer Rooms, editions and progress Pick the next check","use the name in game window to tell which build you opened information about access accounts and party codes only makes sense once know lobby youre what does 1v1 lol unblocked mean here its browser play page runs inside a supported without desktop install managed device or network can still restrict it connection where have permission i at school that depends on schools rules some chromebooks limit both site webgl if is allowed player shows graphics warning check loading symptoms free for guest reloaded offers pick settings want online keep progress across sessions devices review games own profile before changing your data friends do need send friend my login no host share code confirm everyones appears guide covers chooses format classic same account as they separate environments an older menu load even when original features are unavailable see comparison why multiplayer queue wait while works practice checks arena public also matching conditions other players test small custom room whether launch together blank follow not from screen movement smooth but opponents jump position compare behavior with lag low fps looks ready mouse outside fullscreen focus return control"],["/game-not-loading.html","1v1 LOL Not Loading? Browser Checks","tool","Diagnose 1v1 LOL not loading from the Play button to the lobby. Check for WebGL, distinguish a frozen loader from a connection issue and retry safely.","Game Not Loading /game-not-loading white screen black screen WebGL","Symptom and the next useful check Locate the interruption Restart with a clean comparison What to include in a report","start with the last screen you could use a blank player webgl warning and lobby that rejects sign in each point to different stage keep edition exact error visible before changing settings thing see do one check what result tells play cover stays javascript is allowed activate now again keyboard or mouse browser needs create game window graphics acceleration supported desktop reopen it then try context can load arena loading art no progress give first time if stalls restart after closing heavy tabs opened but hasnt completed initialization opens fails guest option available test practice mode help separate login problem from general move match starts verify room party roster worked matchmaking step click queue attempt stalled once same note whether stops at on connection where compare another capable have change variable switching together make disappear without telling which mattered loads camera frozen skip loop focus when already movement jerks lag low fps display symptoms device type button pressed avoid sending passwords tokens account details short enough reproduce saw"],["/fix-lag.html","1v1 LOL Lag and Low FPS Checks","lightning","Tell network lag from low FPS in 1v1 LOL. Use a practice turn, compare a live match and change one browser or graphics setting at a time.","Lag and Low FPS /fix-lag frame pacing network latency low FPS","Two repeatable symptoms Separate two measurements Read three comparison runs When fullscreen feels slower Get the right guide","lag can mean several different things first check whether the camera and menus are choppy before a rival even appears then everything on your side moves normally while opponents or hits arrive late judders during practice turn look for frame pacing device load close extra heavy tabs compare same try lower graphical setting if game offers one keep mouse path between runs local motion is smooth remote actions jump with live match appear to skip positions stays steady network be involved pause transfers connection where youre allowed do so another round smoothness timing change input retest test what result suggests stutter turning toward stationary wall points movement jumping conditions outside fullscreen an improvement at smaller size that rendering cost part of problem you enter action suddenly feels heavier short lap in original window small smoother scene there may more graphics work going larger mode only opponent changes behavior two rounds repeat comparison lowering across board start loading checks never get past lobby consult touch controls issue gesture native mobile edition sensitivity performance tests comparable"],["/fullscreen-and-mouse.html","1v1 LOL Fullscreen and Mouse Focus","keys","Fix the 1v1 LOL mouse when it won’t turn or stays captured. Use fullscreen controls, release the cursor and return focus to the browser game.","Fullscreen and Mouse Focus /fullscreen-and-mouse pointer lock mouse capture","Recover control inside a match Two different states Decode a small failure Where to look next","fullscreen changes the size of player pointer lock lets game turn camera when you move mouse beyond original frame one can work while other still needs a fresh click check which layer has focus inside arena once after returning from another tab or opening guide if menu is open close it through first browser and both need to know where next input goes escape page press release on some browsers also exits stays normal controls are visible use players exit control return your view button again want bigger then directly in window try movement key before resuming fight capture receives keys what works fails scroll links turns dismiss any moves keyboard action actual bind system expanded fallback its available menus mobile touch web edition compatibility assuming an fault doesnt reach follow not loading troubleshooting but judders repeatedly test same lap smaller holding"],["/1v1-lol-reloaded.html","Original 1v1 LOL vs Reloaded","book","Compare the original 1v1 LOL service, the older Classic build and Reloaded. Find the right lobby for online play and avoid mixing builds with friends.","Original vs Reloaded /1v1-lol-reloaded ","Three things players sometimes call the same game One name, different environments Why the party code doesn’t match Choose based on the session","an old 1v1 lol menu can still appear even though the original online service has closed use edition name to choose where you play a lobby that looks familiar may be connected different or it only support part of game what refers expect and official was shut down classic older browser build opened by now separate start screen controls features unavailable reloaded community with guest its own lobbies options depend on one friend sees second button while other is already looking at party stop before sharing another code go back player settings compare which selected same both computers for once menus line up confirm your names in single roster choosing match if searching github check applying keybinds written version teach placement when matchmaking cant find anyone mode comparison short test after loads read faq access account questions switching editions progress finish round ready leave"],["/games-like-1v1-lol.html","Games Like 1v1 LOL","stick","Compare four browser games like 1v1 LOL. Find the closest build fight, a movement-heavy arena shooter or a team archery game with a clear objective.","Games Like 1v1 LOL /games-like-1v1-lol ","Compare one skill at a time Find your next game Switch with a purpose Match a game to a skill Start one session at a time","think about which part of 1v1 lol you want from another game if its placing a wall and taking shot through it start with buildnow gg the other three keep parts experience such as fast angles movement or team routes while changing rules around cover where comes why worth round place edit structures practice build to weapon rhythm in ruleset shell shockers built rooms corners obstacles work on sightlines against rounded mobile targets narrow one castle walls courtyards fixed learn when escort flag carrier cut off pursuit kour io map openings class decisions play quick two candidates same question mind can leave correct already up target view crossing gap lets use your own solve those problems makes read thats there an archery forces how long attack takes before move liked longer battle royale rounds for their pressure rather than shooting try risk shortcut carrying objective is closer feel late rotation free all scoreboard hold lane route each page has player relevant notes opening several browser games at once make comparisons unreliable exact controls are what youre training"],["/buildnow-gg.html","BuildNow GG Unblocked Browser Game","hammer","Play BuildNow GG in your browser and practice the swap from a build to your weapon. Compare practice and duels and learn a safe approach to edits.","BuildNow GG /buildnow-gg "," Transfer one sequence from a 1v1 Compare phases of one switch A player on the other side of your edit ","buildnow gg is the closest choice here if you like building while track another player shapes will feel familiar check bindings inside this game before assuming its edit and weapon inputs work same way as in 1v1 lol find practice option test placing a wall floor ramp without anyone contesting them reasonable first stop because can see where piece appears from different approaches put build away early start behind toward corner select your still covers move out far enough to target then step back bring it live duel pick one on available modes after serious fight ask whether were exposed changing items cant tell slow down sequence watch item hands cover peek return under large may let change floors quickly but exposes more of approach smaller opening foot movement take angle through up rather than chasing their whole retreat run want compare how two games muscle memory helps most when youve checked that controls placement really match intention"],["/shell-shockers.html","Shell Shockers Browser Game Guide","shield","Play Shell Shockers in your browser. Pick an egg class for the map, use corners to cut sightlines and keep your reload behind real cover.","Shell Shockers /shell-shockers "," Match the weapon to the next route Take one room without crossing two sightlines One room, two lanes ","shell shockers is a first person arena shooter with egg characters fixed map cover and class based weapons in build fight you can produce another wall here the next safe position an existing doorway ledge or corner have to reach where youre going try watch for tight corridor close range moving entering from side long opening between buildings rifle opponent changing direction middle of lane distant scoped when available someone closing distance while far at mouth room stop before your whole character steps out look nearest route on that see if leaves exposed two corners choose one shoot puts solid other after exchange move different angle players remember which last shot came because targets are rounded constantly follow center visible shape checking how it has travel missing wide figure whether crosshair leads too much firing theyre already back those corrections entry near secondary exit"],["/narrow-one.html","Narrow One Bow and Flag Guide","bow","Play Narrow One in your browser. Learn bow timing, choose a route to the enemy flag and cover your carrier’s retreat in team archery matches.","Narrow One /narrow-one "," Three jobs during a flag run Create room for the flag A target runs across a courtyard ","narrow one turns aim and movement into a team flag game shot is useful when it buys teammate time to cross courtyard or stops runner on the way home think about route before you commit next target take pick path opposing base second out enemy groups at obvious gate check side stepping anyones held angle escort carrier move just far enough away that set of arrows cant cover both look down likely pursuit from safe edge calling clear exit often best thing can do even have no defend return lane if lose sight crossing between two bases stay near looks onto so react instead trying chase behind approach pickup point for their arrival there your first attempt may land them use see how ahead need distance drawing bow firing while through leave exposed draw step inside shift release try same as an rarely gets shoot whether theyve taken lost separate view makes escorting"],["/kour-io.html","Kour.io Browser FPS Class Guide","target","Play Kour.io in your browser. Pick a class for short corridors or open lanes, take a second route after firing and rehearse a clean retreat.","Kour.io /kour-io "," Test two kinds of route Judge the map before the fight Follow three positions on an unfamiliar map Change your class after you learn the lane ","kour io uses classes and preset maps pick a class for what you can see reach from cover your first trip through map should tell where close corners become open lanes change direction after shot chain of rooms choose whose weapon bring onto nearby doorway quickly look an exit beside the room rather than middle that gives place to reload one exchange suited longer view when is available treat corner as read lane step out again only once know whether someone still watching second route start in covered space walk nearest could moving player then find position without crossing same sightline those three positions give short repeat record stood came next round take two move third earlier if has already seen youre coming 1v1 lol habit transfers finding before switch or new part committing existing fire use counting on building try with exits run time bringing test shorter angles changing limits compare"],["/privacy-policy.html","Privacy Policy","shield","Learn how the 1v1 LOL Unblocked site handles browser requests, game windows and contact emails, and how to manage cookies or request privacy help.","Privacy Policy /privacy-policy ","Which service receives what Cookies and measurement Browser controls and sharing Privacy requests","this policy describes what happens when you read the site open a game window or contact us it also explains how to manage browser storage used by provider action information and purpose page image web host can receive requested address ip other standard request data deliver diagnose errors protect service view visitor counter receives title referring if available screen dimensions color depth your as part of uses measure visits press play embedded needed load its may use cookies local device addresses similar identifiers run sessions apply settings prevent abuse support multiplayer guest profile sign in inside handles details session progress provide accounts live games own environment send an email we from message any attachments them respond investigate issue handle on pages where ads are served third party providers place they beacons serve those let consent prompt is choices usually show block clear for specific origin clearing reset blocking might some functions working optional reading articles does not require opening entering account rely services that necessary their share meet legal obligation security rights complaint exact retention log depends stores keep messages long maintain relevant records ask about access correction deletion sent directly depend tell which interaction mean include enough identify start with controls see terms rules"],["/terms-of-use.html","Terms of Use","book","Read the terms for using the 1v1 LOL Unblocked player and guides, including fair play, browser access, game services and rights to site materials.","Terms of Use /terms-of-use ","Using the site Service and corrections Questions about these terms","this is an independent guide and browser play site these terms cover your use of the its editorial materials embedded game may have separate for accounts lobbies service access conduct services where you permission follow rules device network respect other players keep party codes account information private do not harass interfere with sessions or try to another availability support servers matchmaking modes can change guides describe stated edition scenario relevant controls safety settings that appear in matches disconnect progress depend on rights names assets marks belong their respective owners diagrams are provided personal reading practice must come from appropriate holder copyright notice page identify material needs review as available subject applicable law give practical suggestions cannot predict result a match if control mode description looks wrong report specific menu saw so we assess discrepancy contact questions about privacy policy requests email"],["/dmca.html","Copyright and DMCA Notice","scroll","Find out how to report a copyright concern about material on 1v1 LOL Unblocked and what to include in a takedown or counter notice.","DMCA /dmca ","What to include in a takedown notice Review and counter notices Other requests","if you represent a rights holder and believe material on this site infringes copyrighted work send written notice to the email contact include specific page addresses enough detail identify signature your physical or electronic as person authorized act their behalf original give representative list several works are involved location each relevant url where applicable image filename section title information name mailing address telephone number so recipient can good faith statement state that in use is not by owner agent law of authority accurate under penalty perjury for we assess reports based identified provided removed access disabled happened because mistake misidentification may counter when process allows one what was it appeared required sworn consent jurisdiction service be shared with parties needed claim correction unrelated copyright terms covers how sites guides game materials used"],["/contact.html","Contact 1v1 LOL Unblocked","speech","Contact 1v1 LOL Unblocked about guide corrections, browser problems, privacy or copyrighted material. See what details to include so we can investigate.","Contact /contact ","Choose the subject by what you need Keep account details out of your message Before sending","email us at info 1 v lol unblocked github io choose a clear subject and include the specific page you were using short report with steps exact error is easier to act on than screenshot by itself guide correction title line that needs review edition playing if key or mode different your screen tell where saw difference game browser problem device classic reloaded last worked try loading for startup problems mention what tried before writing privacy copyright request describe interaction produced data notice use information listed dmca state whether rights holder please avoid sending passwords one time codes session tokens full party other sensitive account remove details from screenshots attaching them we can guides site behavior recovery access profiles are handled service faq covers guest play versions invites link affected question still open"],["/sitemap.html","Site Map","map","Browse all pages on 1v1 LOL Unblocked by topic, including setup, game modes, building, weapons, practice, troubleshooting and site information.","Site Map /sitemap ","All pages by topic A starting point","find a guide by the part of game youre working on use setup and controls when getting into lobby then choose one building weapon or movement for next match new to arena start with how play pick mode based what you want practice problem before first loading mouse focus guides in browser help"]].map(([path, title, icon, description, names, headings, body]) => {
+      const name = normalize(names + ' ' + title);
+      return {
+        path, title, icon, description, titleKey: normalize(title),
+        name, nameTerms: tokens(name), headingTerms: tokens(headings),
+        summaryTerms: tokens(description), bodyTerms: body.split(' ')
+      };
+    });
+    const startPages = ['/', '/game-modes.html', '/controls.html', '/building.html',
+      '/weapons.html', '/game-not-loading.html', '/sitemap.html'];
+    let trigger;
+    let firstMatch;
+
+    function weight(terms, word, exact, prefix) {
+      if (terms.includes(word)) return exact;
+      return word.length >= 3 && terms.some(term => term.startsWith(word)) ? prefix : 0;
+    }
+
+    function matches(phrase) {
+      const words = [...new Set(phrase.split(' '))];
+      return index.map(item => {
+        let score = 0;
+        for (const word of words) {
+          const strength = Math.max(
+            weight(item.nameTerms, word, 14, 9),
+            weight(item.headingTerms, word, 8, 6),
+            weight(item.summaryTerms, word, 5, 3),
+            weight(item.bodyTerms, word, 2, 1)
+          );
+          if (!strength) return null;
+          score += strength;
+        }
+        if (item.titleKey === phrase) score += 40;
+        else if (item.name.includes(phrase) && words.length > 1) score += 12;
+        return { item, score };
+      }).filter(Boolean).sort((a, b) => b.score - a.score).map(entry => entry.item);
+    }
+
+    function resultLink(item) {
+      const link = document.createElement('a');
+      link.href = item.path;
+      const icon = document.createElement('img');
+      icon.src = '/assets/icons/' + item.icon + '.webp';
+      icon.alt = '';
+      icon.width = 29;
+      icon.height = 29;
+      const copy = document.createElement('span');
+      const title = document.createElement('strong');
+      title.textContent = item.title;
+      const description = document.createElement('small');
+      description.textContent = item.description;
+      copy.append(title, description);
+      link.append(icon, copy);
+      return link;
+    }
+
+    function update() {
+      const phrase = normalize(query.value);
+      const found = phrase ? matches(phrase) : startPages.map(path => index.find(item => item.path === path));
+      status.textContent = phrase
+        ? found.length + (found.length === 1 ? ' result' : ' results')
+        : 'Suggested pages';
+      firstMatch = null;
+      if (found.length) {
+        const links = found.map(resultLink);
+        results.replaceChildren(...links);
+        if (phrase) firstMatch = links[0];
+      } else {
+        const hint = document.createElement('p');
+        hint.textContent = 'Try a game mode, a control or a shorter phrase.';
+        const directory = document.createElement('a');
+        directory.href = '/sitemap.html';
+        directory.textContent = 'Browse the site map';
+        results.replaceChildren(hint, directory);
+      }
+      results.scrollTop = 0;
+    }
+
+    function openSearch(button) {
+      if (document.querySelector('dialog[open]')) return;
+      trigger = button;
+      query.value = '';
+      update();
+      dialog.showModal();
+      query.focus({ preventScroll: true });
+    }
+
+    document.querySelectorAll('[data-search]').forEach(button => {
+      button.addEventListener('click', () => openSearch(button));
+    });
+    document.querySelector('#close-search').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('close', () => {
+      if (trigger?.isConnected) trigger.focus({ preventScroll: true });
+    });
+    dialog.addEventListener('click', event => {
+      if (event.target !== dialog) return;
+      const box = dialog.getBoundingClientRect();
+      if (event.clientX < box.left || event.clientX > box.right ||
+          event.clientY < box.top || event.clientY > box.bottom) dialog.close();
+    });
+    results.addEventListener('click', event => {
+      if (!event.ctrlKey && !event.altKey && !event.metaKey && !event.shiftKey && event.target.closest('a')) dialog.close();
+    });
+    query.addEventListener('input', update);
+    dialog.addEventListener('keydown', event => {
+      if (event.isComposing) return;
+      const options = [...results.querySelectorAll('a')];
+      if (event.key === 'Enter' && event.target === query && normalize(query.value)) {
+        event.preventDefault();
+        firstMatch?.click();
+      }
+      if (event.key !== 'ArrowDown' && event.key !== 'ArrowUp') return;
+      if (event.target !== query && !options.includes(event.target)) return;
+      const current = options.indexOf(event.target);
+      const next = current + (event.key === 'ArrowDown' ? 1 : -1);
+      if (next < options.length) {
+        event.preventDefault();
+        (options[next] || query).focus();
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key !== '/' || event.defaultPrevented || event.isComposing ||
+          event.altKey || event.ctrlKey || event.metaKey || document.fullscreenElement ||
+          document.querySelector('.rail.visible, .player.expanded, dialog[open]') ||
+          event.target.closest?.('input, textarea, select, [contenteditable]:not([contenteditable="false"])')) return;
+      event.preventDefault();
+      openSearch(document.activeElement);
+    });
+  })();
+
+    const gameSource = null;
+
+    const keyFilter = document.querySelector('#filter-keys');
+    if (keyFilter) {
+      const rows = [...document.querySelectorAll('.keymap tbody tr, .controls-keymap tbody tr')];
+      function filterKeys() {
+        let hits = 0;
+        const text = keyFilter.value.toLowerCase().trim();
+        for (const row of rows) {
+          row.hidden = !row.textContent.toLowerCase().includes(text);
+          if (!row.hidden) hits++;
+        }
+        keyFilter.parentElement.querySelector('output').textContent = hits
+          ? hits + (hits === 1 ? ' action' : ' actions')
+          : 'No matching controls. Try a key or a shorter action name.';
+      }
+      keyFilter.addEventListener('input', filterKeys);
+      filterKeys();
+    }
+
+    const scoreForm = document.querySelector('.score-form');
+    if (scoreForm) {
+      scoreForm.addEventListener('submit', event => {
+        event.preventDefault();
+        const attempts = scoreForm.elements.attempts.valueAsNumber;
+        const hits = scoreForm.elements.hits.valueAsNumber;
+        const output = scoreForm.querySelector('output');
+        if (!Number.isInteger(attempts) || !Number.isInteger(hits) || attempts < 1 || hits < 0 || hits > attempts) {
+          output.textContent = 'Enter hits from zero up to the number of attempts.';
+          return;
+        }
+        output.textContent = (100 * hits / attempts).toFixed(1).replace(/\.0$/, '') + '% first hits';
+      });
+    }
+
+    if (gameSource) {
+      const player = document.querySelector('#player');
+      const poster = player.querySelector('.poster');
+      const opening = player.querySelector('.frame-loading');
+      const full = document.querySelector('#game-full');
+      const reset = document.querySelector('#game-reset');
+      let windowExpanded = false;
+      let iframe;
+      let openingDelay;
+
+      document.querySelector('#start-game').addEventListener('click', () => {
+        if (iframe) return;
+        const next = document.createElement('iframe');
+        next.title = player.getAttribute('aria-label');
+        next.src = gameSource;
+        next.allow = 'fullscreen; autoplay; gamepad';
+        next.allowFullscreen = true;
+        next.referrerPolicy = 'strict-origin-when-cross-origin';
+        const done = () => {
+          if (iframe !== next) return;
+          clearTimeout(openingDelay);
+          opening.hidden = true;
+        };
+        next.addEventListener('load', done, {once:true});
+        openingDelay = setTimeout(done, 12000);
+        iframe = next;
+        poster.hidden = true;
+        opening.hidden = false;
+        reset.hidden = false;
+        player.querySelector('.screen').append(next);
+        next.focus({preventScroll:true});
+      });
+
+      reset.addEventListener('click', () => {
+        clearTimeout(openingDelay);
+        iframe?.remove();
+        iframe = undefined;
+        opening.hidden = true;
+        poster.hidden = false;
+        reset.hidden = true;
+        poster.querySelector('button').focus();
+      });
+
+      function syncFullscreen() {
+        const expanded = Boolean(document.fullscreenElement) || windowExpanded;
+        player.classList.toggle('expanded', windowExpanded);
+        document.body.classList.toggle('no-scroll', windowExpanded);
+        full.querySelector('span').textContent = expanded ? 'Exit fullscreen' : 'Fullscreen';
+        full.querySelector('use').setAttribute('href', expanded ? '#i-exit' : '#i-full');
+      }
+      document.addEventListener('fullscreenchange', syncFullscreen);
+      full.addEventListener('click', async () => {
+        if (document.fullscreenElement) await document.exitFullscreen();
+        else if (windowExpanded) windowExpanded = false;
+        else {
+          try { await player.requestFullscreen(); }
+          catch { windowExpanded = true; }
+        }
+        syncFullscreen();
+      });
+      document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && windowExpanded && !document.querySelector('dialog[open]')) {
+          windowExpanded = false;
+          syncFullscreen();
+        }
+      });
+    }
+
+  </script>
+</body>
+</html>
